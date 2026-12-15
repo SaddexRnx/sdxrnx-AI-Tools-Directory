@@ -15,8 +15,6 @@
 | **AgentGPT** | Autonomous AI agent platform | ❓ Unknown | [🔗 Visit](https://agentgpt.reworkd.ai/) |
 | **Airtop** | Airtop is a conversational web agent builder. It lets you create AI agents that can log in, browse any website, extract data, and complete tasks - just by describing what you want in plain English. No code, no workflows, no APIs. Just words. | ❓ Unknown | [🔗 Visit](https://airtop.ai) |
 | **Amazon Bedrock Agents** | Fully managed capability that helps you accelerate generative AI application development by enabling AI agents to execute multi-step tasks across your company's systems and data sources. | ❓ Unknown | [🔗 Visit](https://aws.amazon.com/bedrock/agents/) |
-| **Amazon Bedrock Agents** | Fully managed capability that helps you accelerate generative AI application development by enabling AI agents to execute multi-step tasks across your company's systems and data sources. | ❓ Unknown | [🔗 Visit](https://aws.amazon.com/bedrock/agents/) |
-| **Amazon Lex** | Fully managed AI service for building conversational interfaces using voice and text. Powers Amazon Alexa and enables you to create chatbots and virtual assistants with natural language understanding capabilities. | ❓ Unknown | [🔗 Visit](https://aws.amazon.com/lex/) |
 | **Amazon Lex** | Fully managed AI service for building conversational interfaces using voice and text. Powers Amazon Alexa and enables you to create chatbots and virtual assistants with natural language understanding capabilities. | ❓ Unknown | [🔗 Visit](https://aws.amazon.com/lex/) |
 | **Anybiz** | AI SDRs for B2B sales automation. Handles email, LinkedIn, and phone outreach with lead scoring, workflow automation, and a 300M+ business contact database | ❓ Unknown | [🔗 Visit](https://link.aitoolsdirectory.com/anybiz) |
 | **AutoGPT** | Autonomous GPT agent | ❓ Unknown | [🔗 Visit](https://autogpt.net/) |
@@ -52,8 +50,7 @@
 | **Waydev** | Waydev is a software engineering intelligence platform created for engineering leaders that leverages insights from the engineering stack to improve health, accelerate delivery, and enhance planning! | ❓ Unknown | [🔗 Visit](https://waydev.com) |
 | **Write Human** | Write Human is an AI-powered productivity tool that automates repetitive workflows and streamlines task management, empowering users to work more efficiently. | ❓ Unknown | [🔗 Visit](https://writehuman.ai) |
 | **Xero AI** | Xero's AI automates bookkeeping, speeds reconciliation, predicts cash flow, and includes a conversational assistant for tasks and financial questions | ❓ Unknown | [🔗 Visit](https://link.aitoolsdirectory.com/xero) |
-| **Zapier AI** | AI-powered automation platform | ❓ Unknown | [🔗 Visit](https://zapier.com/ai) |
-| **Zapier AI** | AI automation for workflows with clunky but functional UX. | ❓ Unknown | [🔗 Visit](https://zapier.com/) |
+| **Zapier AI** | AI automation for workflows with clunky but functional UX. | ❓ Unknown | [🔗 Visit](https://zapier.com/ai) |
 | **n8n** | Open-source workflow automation tool for connecting APIs and services. | ❓ Unknown | [🔗 Visit](https://n8n.io/) |
 | **qRaptor** | qRaptor is a revolutionary no-code platform for building agent-native AI applications. Create intelligent multi-agent systems with drag-and-drop simplicity. Perfect for enterprises and developers looking to build AI-powered applications quickly. | ❓ Unknown | [🔗 Visit](https://qraptor.com) |
 

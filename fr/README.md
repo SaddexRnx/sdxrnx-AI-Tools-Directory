@@ -4,7 +4,7 @@
 
 Merci de votre intérêt pour la version française du Répertoire d'Outils d'IA !
 
-En raison de la taille massive de l'ensemble de données (plus de 6,638 outils), la traduction de toutes les descriptions d'outils est un processus long. Nous travaillons actuellement à la traduction du catalogue complet.
+En raison de la taille massive de l'ensemble de données (plus de 5,300 outils), la traduction de toutes les descriptions d'outils est un processus long. Nous travaillons actuellement à la traduction du catalogue complet.
 
 En attendant, veuillez vous référer au [README en anglais](../README.md) pour la liste complète et catégorisée des outils.
 

@@ -7,8 +7,8 @@ LANGUAGES = {
     "es": "Español",
     "fr": "Français"
 }
-TELEGRAM_CONTACT = "t.me/saddex.x"
-TOOL_COUNT = "6,638"
+TELEGRAM_CONTACT = "t.me/Saddex_x"
+TOOL_COUNT = "5,300"
 
 # The core English message to be translated
 ENGLISH_MESSAGE = """

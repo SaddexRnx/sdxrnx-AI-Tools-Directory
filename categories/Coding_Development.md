@@ -47,8 +47,7 @@
 | **Apache Zeppelin** | Web-based notebook | ❓ Unknown | [🔗 Visit](https://apache.com) |
 | **Appcelerator** | Mobile app development platform | ❓ Unknown | [🔗 Visit](https://axway.com) |
 | **Appwrite** | Open source backend server | ❓ Unknown | [🔗 Visit](https://appwrite.com) |
-| **AskCodi** | AI code generation assistant | ❓ Unknown | [🔗 Visit](https://askcodi.com) |
-| **AskCodi** | Versatile AI coding assistant for code generation, explanations, and test creation across multiple programming languages with natural language prompts. | ❓ Unknown | [🔗 Visit](https://www.askcodi.com/) |
+| **AskCodi** | Versatile AI coding assistant for code generation, explanations, and test creation across multiple programming languages with natural language prompts. | ❓ Unknown | [🔗 Visit](https://askcodi.com) |
 | **AssemblyAI** | Build voice AI apps with a single API | ❓ Unknown | [🔗 Visit](https://www.assemblyai.com) |
 | **AutoCommit AI** | Intelligent git commit assistant that analyzes code changes and generates descriptive commit messages following best practices. | 🟢 Free | [🔗 Visit](https://autocommitai.com/) |
 | **AutoKeras** | AutoML for deep learning | ❓ Unknown | [🔗 Visit](https://autokeras.com) |
@@ -90,11 +89,9 @@
 | **CodeSandbox** | Online IDE | ❓ Unknown | [🔗 Visit](https://codesandbox.com) |
 | **CodeT5** | Code understanding and generation | ❓ Unknown | [🔗 Visit](https://salesforce.com) |
 | **CodeT5** | AI code generation and completion | ❓ Unknown | [🔗 Visit](https://github.com/salesforce/CodeT5) |
-| **CodeT5+** | Enhanced CodeT5 model | ❓ Unknown | [🔗 Visit](https://salesforce.com) |
 | **CodeWhisperer** | Amazon's AI-powered code companion that provides real-time code suggestions, security scanning, and reference tracking for better coding practices. | 🟢 Free | [🔗 Visit](https://aws.amazon.com/codewhisperer/) |
 | **CodeWithMe** | Real-time collaborative coding | ❓ Unknown | [🔗 Visit](https://jetbrains.com) |
 | **Codeium** | Free AI coding assistant offering unlimited completions for over 70 programming languages, with advanced AI chat and code search capabilities. | 🟢 Free | [🔗 Visit](https://codeium.com/) |
-| **Codeium** | Free AI code acceleration | 🟢 Free | [🔗 Visit](https://codeium.com) |
 | **Codeium for Business** | Enterprise version of Codeium with team management, enterprise security, advanced analytics, and team collaboration features. | ❓ Unknown | [🔗 Visit](https://codeium.com/enterprise) |
 | **Codespaces** | Cloud development environments | ❓ Unknown | [🔗 Visit](https://github.com) |
 | **Codestral** | Empowering developers and democratizing code generation with an open-weight AI model. | ❓ Unknown | [🔗 Visit](https://codestral.ai) |
@@ -114,7 +111,6 @@
 | **Excel Formula Bot** | Generate Excel formulas from natural language effortlessly. | ❓ Unknown | [🔗 Visit](https://excelformulabot.com/) |
 | **FIM** | Fill in the Middle model | ❓ Unknown | [🔗 Visit](https://meta.com) |
 | **FLAML** | Lightweight Python library for efficient automation of machine learning and AI operations. Automates workflow based on large language models, machine learning models. | ❓ Unknown | [🔗 Visit](https://microsoft.github.io/FLAML/) |
-| **FLAML** | Lightweight Python library for efficient automation of machine learning and AI operations. Automates workflow based on large language models, machine learning models. | ❓ Unknown | [🔗 Visit](https://microsoft.github.io/FLAML/) |
 | **Fast.ai** | Simplifies deep learning with accessible courses and tools. | 🟢 Free | [🔗 Visit](https://www.fast.ai/) |
 | **Fast.ai** | Deep learning library | ❓ Unknown | [🔗 Visit](https://fast.ai.com) |
 | **Fastly** | Edge cloud platform | ❓ Unknown | [🔗 Visit](https://fastly.com) |
@@ -127,13 +123,11 @@
 | **GPT-3 Playground** | Unleash AI-driven text generation with unparalleled versatility and customization. | ❓ Unknown | [🔗 Visit](https://platform.openai.com/playground) |
 | **GPy** | Gaussian processes framework | ❓ Unknown | [🔗 Visit](https://sheffield.com) |
 | **GameLift** | Game hosting and matchmaking | ❓ Unknown | [🔗 Visit](https://amazonwebservices.com) |
-| **Gemini** | Google's answer to GPT-4. Google's largest and most capable AI model. Built from the ground up to be multimodal. | ❓ Unknown | [🔗 Visit](https://gemini.google.com) |
-| **Gemini** | Google's multimodal AI assistant with advanced reasoning capabilities, strong performance on algorithmic problems, and tight Google ecosystem integration. | 🟢 Free | [🔗 Visit](https://gemini.google.com/) |
+| **Gemini** | Google's multimodal AI assistant with advanced reasoning capabilities, strong performance on algorithmic problems, and tight Google ecosystem integration. | 🟢 Free | [🔗 Visit](https://gemini.google.com) |
 | **Gemini CLI** | Google's open-source AI agent for the terminal using Gemini 2.5 Pro with 1 million token context for large codebase analysis and task execution. | 🟢 Free | [🔗 Visit](https://github.com/google-gemini/generative-ai-cli) |
 | **GitFluence** | AI-powered instant Git command suggestions for streamlined development workflows. | 🟢 Free | [🔗 Visit](https://www.gitfluence.com/) |
 | **GitHub Codespaces** | GitHub cloud development | ❓ Unknown | [🔗 Visit](https://github.com) |
 | **GitHub Copilot** | AI-powered coding assistant by GitHub and OpenAI that provides real-time code suggestions, completions, and helps with debugging across dozens of programming languages. | 🟢 Free | [🔗 Visit](https://github.com/features/copilot) |
-| **GitHub Copilot** | AI pair programmer by GitHub | ❓ Unknown | [🔗 Visit](https://github.com/features/copilot) |
 | **GitHub Copilot CLI** | Command-line interface for GitHub Copilot providing AI-powered terminal assistance and command generation for developers. | ❓ Unknown | [🔗 Visit](https://github.com/features/copilot) |
 | **GitHub Copilot Workspace** | AI-powered development environment within GitHub for repository analysis, code generation, and collaborative development workflows. | ❓ Unknown | [🔗 Visit](https://github.com/features/copilot/copilot-workspace) |
 | **Gitpod** | Cloud development environments | ❓ Unknown | [🔗 Visit](https://typefox.com) |
@@ -154,7 +148,6 @@
 | **Hugging Face Transformers** | State-of-the-art pre-trained models for NLP, audio, and image processing | 🟢 Free | [🔗 Visit](https://huggingface.co/transformers) |
 | **Hydra Config** | Framework for configurating complex applications | ❓ Unknown | [🔗 Visit](https://facebook.com) |
 | **Hypernets** | A general AutoML framework to simplify the development of End-to-end AutoML toolkits in specific domains. Supports Tensorflow, Keras, Pytorch, Sklearn, LightGBM, XGBoost. | ❓ Unknown | [🔗 Visit](https://hypernets.readthedocs.io/) |
-| **Hypernets** | A general AutoML framework to simplify the development of End-to-end AutoML toolkits in specific domains. Supports Tensorflow, Keras, Pytorch, Sklearn, LightGBM, XGBoost. | ❓ Unknown | [🔗 Visit](https://hypernets.readthedocs.io/) |
 | **IBM Watson Studio** | AI and ML studio | ❓ Unknown | [🔗 Visit](https://ibm.com) |
 | **InCoder** | Bidirectional code generation | ❓ Unknown | [🔗 Visit](https://meta.com) |
 | **JAX** | Framework for high-performance ML research with automatic differentiation | 🟢 Free | [🔗 Visit](https://jax.readthedocs.io) |
@@ -165,9 +158,8 @@
 | **Jupyter Notebook** | Interactive computing environment | ❓ Unknown | [🔗 Visit](https://projectjupyter.com) |
 | **JupyterLab** | Next-gen Jupyter notebook | ❓ Unknown | [🔗 Visit](https://projectjupyter.com) |
 | **Kaggle Kernels** | Kaggle's ML environment | ❓ Unknown | [🔗 Visit](https://kaggle.com) |
-| **Keras** | User-friendly deep learning framework built on heavyweight platforms | 🟢 Free | [🔗 Visit](https://keras.io) |
+| **Keras** | Python-based open-source library for neural networks as TensorFlow interface. | 🟢 Free | [🔗 Visit](https://keras.io) |
 | **Keras** | High-level neural networks API | ❓ Unknown | [🔗 Visit](https://google.com) |
-| **Keras** | Python-based open-source library for neural networks as TensorFlow interface. | ❓ Unknown | [🔗 Visit](https://keras.io/) |
 | **Kilo Code** | AI coding agent for VS Code and JetBrains providing code generation, task automation, and intelligent suggestions for enhanced productivity. | 🟢 Free | [🔗 Visit](https://kilocode.ai/) |
 | **Kite** | AI code completions for Python | ❓ Unknown | [🔗 Visit](https://kite.com/) |
 | **Kubeflow** | ML toolkit for Kubernetes | ❓ Unknown | [🔗 Visit](https://google.com) |
@@ -188,7 +180,6 @@
 | **Mistral AI** | Open and portable generative AI for devs and businesses. Committed to empower the AI community with open technology. | ❓ Unknown | [🔗 Visit](https://mistral.ai) |
 | **Modal** | A serverless platform designed for running Python code in the cloud, suitable for model fine-tuning, hosting fine-tuned models, big batch jobs, and voice-to-voice AI experiments. | ❓ Unknown | [🔗 Visit](https://modal.com) |
 | **Monica** | AI assistant revolutionizing chat, writing, coding, and more. | ❓ Unknown | [🔗 Visit](https://monica.im/) |
-| **NNI** | An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning. | ❓ Unknown | [🔗 Visit](https://nni.readthedocs.io) |
 | **NNI** | An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning. | ❓ Unknown | [🔗 Visit](https://nni.readthedocs.io) |
 | **Nakama** | Game backend server | ❓ Unknown | [🔗 Visit](https://heroiclabs.com) |
 | **Neptune ML** | ML metadata management | ❓ Unknown | [🔗 Visit](https://neptune.com) |
@@ -233,7 +224,6 @@
 | **Scikit-learn** | Machine learning library for Python | ❓ Unknown | [🔗 Visit](https://scikit-learn.com) |
 | **Seldon Core** | ML deployment platform | ❓ Unknown | [🔗 Visit](https://seldon.com) |
 | **Sourcegraph Cody** | AI-powered coding assistant integrated with Sourcegraph's code search, providing repository-wide intelligence for large codebases. | 🟢 Free | [🔗 Visit](https://sourcegraph.com/cody) |
-| **Sourcegraph Cody** | AI coding assistant with codebase context | ❓ Unknown | [🔗 Visit](https://sourcegraph.com/cody) |
 | **Spektral** | Graph neural networks in Python | ❓ Unknown | [🔗 Visit](https://daniil.com) |
 | **Stable API** | API platform for Stable models | ❓ Unknown | [🔗 Visit](https://stabilityai.com) |
 | **Stable Diffusion** | Open models in every modality, for everyone, everywhere. | ❓ Unknown | [🔗 Visit](https://stability.ai/stablediffusion) |
@@ -243,7 +233,6 @@
 | **Statsmodels** | Statistical modeling | ❓ Unknown | [🔗 Visit](https://statsmodels.com) |
 | **Supabase** | Open source Firebase alternative | ❓ Unknown | [🔗 Visit](https://supabase.com) |
 | **Tabnine** | Enterprise-focused AI code completion tool with deep learning models that adapt to individual coding styles and provide contextually accurate suggestions. | 🟢 Free | [🔗 Visit](https://www.tabnine.com/) |
-| **Tabnine** | AI code completion tool | ❓ Unknown | [🔗 Visit](https://tabnine.com) |
 | **Tavus** | One of the companies with highest profile and most impressive product offerings in AI models for video avatars. | ❓ Unknown | [🔗 Visit](https://www.tavus.io) |
 | **Teachable Machine** | Train AI models without code | ❓ Unknown | [🔗 Visit](https://teachablemachine.withgoogle.com/) |
 | **Tencent Cloud AI** | AI services on Tencent cloud | ❓ Unknown | [🔗 Visit](https://tencentcloud.com) |
@@ -258,7 +247,7 @@
 | **Vast.ai** | GPU marketplace | ❓ Unknown | [🔗 Visit](https://vast.ai.com) |
 | **Vercel** | Frontend hosting platform | ❓ Unknown | [🔗 Visit](https://vercel.com) |
 | **Visual Studio 2022 AI** | Microsoft's AI-powered coding assistance within Visual Studio 2022 for debugging, testing, and intelligent code completion. | ❓ Unknown | [🔗 Visit](https://visualstudio.microsoft.com/vs/) |
-| **Vowpal Wabbit** | Fast online learning algorithm | ❓ Unknown | [🔗 Visit](https://yahoo/vowpal.com) |
+| **Vowpal Wabbit** | Fast online learning algorithm | ❓ Unknown | No link yet |
 | **Vultr** | Cloud compute provider | ❓ Unknown | [🔗 Visit](https://vultr.com) |
 | **Warp** | Modern Rust-based terminal with AI-powered agent, block-based UI for structuring commands, and collaborative workflows for terminal automation. | 🟢 Free | [🔗 Visit](https://www.warp.dev/) |
 | **Weights & Biases** | ML experiment tracking | ❓ Unknown | [🔗 Visit](https://weightsandbiases.com) |

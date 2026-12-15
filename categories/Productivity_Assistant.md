@@ -35,7 +35,7 @@
 | **AI2SQL** | AI-powered SQL query generator that converts natural language to SQL queries with support for multiple databases and query optimization. | 🟢 Free | [🔗 Visit](https://ai2sql.io/) |
 | **AIVA** | AI music composition tool with style-based generation (epic orchestral, cinematic cyberpunk), chord progression composition, audio reference uploads, and timeline editor for editing. | 🟢 Free | [🔗 Visit](https://aiva.ai) |
 | **Activepieces** | Open-source automation platform with self-hosting options, white-label capabilities, and cost-effective deployment for customized automation experiences and engineering teams. | 🟢 Free | [🔗 Visit](https://activepieces.com) |
-| **Adobe Express AI** | AI-enhanced content creation platform | 🟡 Varies | [🔗 Visit](adobeexpressai) |
+| **Adobe Express AI** | AI-enhanced content creation platform | 🟡 Varies | No link yet |
 | **Adobe Firefly** | An AI model used for generating and modifying images. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/adobe-firefly) |
 | **Adobe Photoshop AI** | AI-powered image editing integrated into Adobe Photoshop. Features Generative Fill, content-aware edits, and advanced compositing capabilities with commercial safety. | ❓ Unknown | [🔗 Visit](https://www.adobe.com/products/photoshop/ai.html) |
 | **AgentGPT** | Web-based AI agent platform that automates tasks through natural language instructions with autonomous execution, goal-oriented planning, and web interaction capabilities. | 🟢 Free | [🔗 Visit](https://agentgpt.reworkd.ai) |
@@ -55,8 +55,7 @@
 | **AppSheet** | Google's no-code app development platform with AI features for automatic app creation, data source integration, workflow automation, and mobile app generation. | 🟢 Free | [🔗 Visit](https://appsheet.com) |
 | **Arc Browser** | AI-powered browser with radically different UI, vertical sidebar organization, AI-powered search, split view windows, Spaces and Profiles for organization, and deep customization. | 🟢 Free | [🔗 Visit](https://arc.net) |
 | **Asana** | Leading project management platform with AI-powered features including Smart Status detection, Smart Goals using workspace data, ML-powered relevance sorting, and comprehensive project overview screens. | 🟢 Free | [🔗 Visit](https://asana.com) |
-| **Asana AI** | AI-powered project and task management | 🟡 Varies | [🔗 Visit](asanaai) |
-| **Asana AI** | AI-powered productivity solution | 🟡 Varies | [🔗 Visit](https://www.asanaai.com) |
+| **Asana AI** | AI-powered project and task management | 🟡 Varies | [🔗 Visit](https://www.asanaai.com) |
 | **AssemblyAI** | AI-powered transcription API with advanced features including sentiment analysis, topic detection, and custom vocabulary. Offers high accuracy with speaker separation and noise reduction. | 🟢 Free | [🔗 Visit](https://www.assemblyai.com/) |
 | **AssemblyAI** | Build voice AI apps with a single API | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/assemblyai) |
 | **Astra** | Astra turns website visitors into qualified customers 24/7. Learns your brand & docs for natural conversations, scores leads, and hands off to your CRM/Slack when they're ready to buy—even while you sleep. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/astra) |
@@ -67,7 +66,6 @@
 | **Azure OpenAI Service** | Build your own copilot and generative AI applications. The only platform other than OpenAI that serves OpenAI's models. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/azure-openai-service) |
 | **Backtrack 2.0** | Backtrack is a meeting recording app that overwrites a 5 hour window of audio/video over and over throughout the day, locally on your Mac. | ❓ Unknown | [🔗 Visit](https://www.backtrack.community) |
 | **Backtrack 2.0** | Backtrack is a meeting recording app that overwrites a 5 hour window of audio/video over and over throughout the day, locally on your Mac. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/backtrack-2-0) |
-| **Backtrack 2.0** | Backtrack is a meeting recording app that overwrites a 5 hour window of audio/video over and over throughout the day, locally on your Mac. | ❓ Unknown | [🔗 Visit](https://www.backtrack.community) |
 | **Balabolka** | Free text-to-speech software with multiple voice engine support. Features batch conversion, file format support, and customizable speech parameters for accessibility and content creation. | 🟢 Free | [🔗 Visit](http://balabolka.site/) |
 | **Bardeen** | AI-powered browser extension for robotic process automation with web scraping capabilities, natural language automation creation, and focus on user-initiated browser actions. | 🟢 Free | [🔗 Visit](https://www.bardeen.ai) |
 | **Base44** | Build fully-functional apps in minutes No coding necessary. Shape your ideas into apps that work your way. Base44 lets you build fully-functional apps in minutes with just your words. No coding necessary. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/base44) |
@@ -76,13 +74,12 @@
 | **BeeDone** | Gamified task management platform that turns tasks into games with rewards, habit tracking, AI assistant guidance, and 'Task Roulette' for random task selection. | 🟢 Free | [🔗 Visit](https://www.beedone.com) |
 | **Blazing Docs** | AI-powered documentation generator that creates comprehensive technical documentation from code with support for multiple formats and APIs. | 🟢 Free | [🔗 Visit](https://blazingdocs.com/) |
 | **Bolt** | StackBlitz's AI-powered full-stack app builder using WebContainers for browser-native development with prompt-to-app generation. | 🟢 Free | [🔗 Visit](https://bolt.new/) |
-| **Boomerang AI** | AI email scheduling and writing assistant | 🟡 Varies | [🔗 Visit](boomerangai) |
+| **Boomerang AI** | AI email scheduling and writing assistant | 🟡 Varies | No link yet |
 | **Bubbles** | Eliminate live meetings, share feedback with screen recording and voiceovers, and stay on track with smart reminders. Free to use. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/bubbles) |
-| **Bubbles** | Eliminate live meetings, share feedback with screen recording and voiceovers, and stay on track with smart reminders. Free to use. | ❓ Unknown | [🔗 Visit](https://bubbles.us) |
 | **Bubbles** | Eliminate live meetings, share feedback with screen recording and voiceovers, and stay on track with smart reminders. Free to use. | ❓ Unknown | [🔗 Visit](https://bubbles.us) |
 | **Buffer** | Social media management platform with AI features for sharpening messages per platform, tone and length customization, scheduling optimization, and performance tracking. | 🟢 Free | [🔗 Visit](https://buffer.com) |
 | **Caesr AI** | AI productivity tool | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/caesr-ai) |
-| **Canva AI** | AI-powered design and visual communication | 🟡 Varies | [🔗 Visit](canvaai) |
+| **Canva AI** | AI-powered design and visual communication | 🟡 Varies | [🔗 Visit](https://futuretools.link/canva-ai) |
 | **Capacities** | Like an artist's studio, Capacities is a place for all your information. It stores your knowledge and can resurface it, right when you need it. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/capacities) |
 | **Cartesia** | Considered the best choice for many applications, balancing low latency (~200ms), high quality, and relatively low cost. Also offers voice cloning. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/cartesia) |
 | **Cartesia AI** | Real-time text-to-speech platform with 40-millisecond latency and voice cloning from 3-second audio samples. Features on-device AI models, 14-language support, and competitive pricing for instant voice generation. | 🟢 Free | [🔗 Visit](https://cartesia.ai/) |
@@ -104,8 +101,7 @@
 | **Clay** | Prospect 31M Companies & 770M People from LinkedIn in Clay. Then, enrich, research, and act on live people and company data sets to get those positive responses you've always wanted from your dream customers. Cut your manual work, reduce reliance on Upwork, and keep engineering time focused on your beautiful product. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/clay) |
 | **Clearscope** | AI tool for optimizing human-written content for SEO to rank fast and well. Provides keyword and readability suggestions from top SERPs with live content scoring, search intent matching, and Google Docs integration. | ❓ Unknown | [🔗 Visit](https://clearscope.io/) |
 | **ClickUp** | Comprehensive project management solution with AI features including dashboard Q&A, AI space summaries, duplicate task detection, stuck task identification, and built-in AI writer. | 🟢 Free | [🔗 Visit](https://clickup.com) |
-| **ClickUp AI** | AI-powered productivity solution | 🟡 Varies | [🔗 Visit](https://www.clickupai.com) |
-| **ClickUp AI** | AI-powered project management and productivity | 🟡 Varies | [🔗 Visit](clickupai) |
+| **ClickUp AI** | AI-powered project management and productivity | 🟡 Varies | [🔗 Visit](https://www.clickupai.com) |
 | **Cline** | Local-first coding agent for VS Code that acts as a task-based assistant with plan-and-act workflow, file/terminal control, and snapshot checkpoints. | 🟢 Free | [🔗 Visit](https://github.com/cline/cline) |
 | **Clockwise** | AI team calendar orchestration tool that syncs team calendars, creates focus time blocks, resolves conflicts, provides Slack integration, and offers organization-level productivity analytics. | 🟢 Free | [🔗 Visit](https://www.getclockwise.com) |
 | **CodeGPT** | Multi-model AI coding agent platform supporting various LLMs and providing repository-wide context understanding with customizable agents. | 🟢 Free | [🔗 Visit](https://codegpt.co/) |
@@ -127,7 +123,6 @@
 | **Craft** | Customizable document-based application with generative AI features, note explanation capabilities, flexible organization, and Apple ecosystem integration. | ❓ Unknown | [🔗 Visit](https://craft.do) |
 | **Curated List of AI Tools** | Over 140 AI tools with 44 different categories for AI business creators | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/curated-list-of-ai-tools) |
 | **Curated List of AI Tools** | Over 140 AI tools with 44 different categories for AI business creators | ❓ Unknown | [🔗 Visit](https://searchingineer.gumroad.com/l/curated-list-of-ai-tools) |
-| **Curated List of AI Tools** | Over 140 AI tools with 44 different categories for AI business creators | ❓ Unknown | [🔗 Visit](https://searchingineer.gumroad.com/l/curated-list-of-ai-tools) |
 | **Cursor** | The AI Code Editor. Built to make you extraordinarily productive, Cursor is the best way to code with AI. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/cursor) |
 | **Cursor** | AI-powered code editor built on VS Code that offers natural language editing, multi-step refactoring, and background autonomous agents for advanced AI-assisted development. | 🟢 Free | [🔗 Visit](https://cursor.com/) |
 | **Cypress** | Modern web testing framework with AI-enhanced features for end-to-end testing, component testing, and interactive debugging. | 🟢 Free | [🔗 Visit](https://www.cypress.io/) |
@@ -140,9 +135,9 @@
 | **Deepgram** | Real-time speech recognition API with low latency and high accuracy. Features custom model training, real-time transcription, and developer-friendly APIs for various applications. | 🟢 Free | [🔗 Visit](https://deepgram.com/) |
 | **Deepgram** | Voice AI platform for developers. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/deepgram) |
 | **Den** | Cursor for knowledge workers | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/den) |
-| **Dialpad AI** | AI-powered business communications | 🟡 Varies | [🔗 Visit](dialpadai) |
+| **Dialpad AI** | AI-powered business communications | 🟡 Varies | No link yet |
 | **Director** | AI development tool | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/director) |
-| **Discord AI** | AI-enhanced community communication | 🟡 Varies | [🔗 Visit](discordai) |
+| **Discord AI** | AI-enhanced community communication | 🟡 Varies | No link yet |
 | **Draftboard** | Our autonomous agent maps your network to identify the people best positioned to make intros to your targets - for sales, fundraising, recruiting, you name it. Draftboard's agent identifies, maps and scores your intro paths - and makes it seamless to ask for those intros. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/draftboard) |
 | **Dreamlit AI** | AI coding platform | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/dreamlit) |
 | **Dropbox Dash** | Universal search platform that connects with all data sources, creates AI-powered dashboards, provides deep search capabilities on cloud files, and centralizes information access. | ❓ Unknown | [🔗 Visit](https://www.dropbox.com/dash) |
@@ -156,16 +151,14 @@
 | **Evernote** | Classic note-taking application with robust AI editing features including summarizing, rephrasing, tone changes, comprehensive search across all content types, and powerful task management. | 🟢 Free | [🔗 Visit](https://evernote.com) |
 | **Everyday** | AI productivity tool | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/everyday-4) |
 | **Fal** | Known for very fast implementations of image models. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/fal) |
-| **Fathom** | AI meeting recording and transcription | 🟡 Varies | [🔗 Visit](fathom) |
+| **Fathom** | Free AI meeting assistant offering unlimited transcription and core features for individuals, with team plans including meeting statistics, keyword alerts, and CRM automation capabilities. | 🟡 Varies | [🔗 Visit](https://fathom.video) |
 | **Fathom** | Records, transcribes, and summarizes your meetings so you can focus on the conversation - #1 Rated AI Notetaker on G2 | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/fathom) |
-| **Fathom** | Free AI meeting assistant offering unlimited transcription and core features for individuals, with team plans including meeting statistics, keyword alerts, and CRM automation capabilities. | 🟢 Free | [🔗 Visit](https://fathom.video) |
 | **FeedHive** | Social media management platform with AI-powered content recycling, vast collection of management tools, and automated content optimization for multiple social platforms. | ❓ Unknown | [🔗 Visit](https://feedhive.com) |
 | **Fellow** | AI-powered meeting management platform with comprehensive templates, agenda creation, action item tracking, copilot assistance, strong security posture, and extensive integration capabilities. | 🟢 Free | [🔗 Visit](https://fellow.app) |
 | **Fellow.ai** | Record, transcribe and summarize every meeting with the only AI meeting assistant built with privacy and security in mind. | ❓ Unknown | [🔗 Visit](https://fellow.app) |
 | **Fellow.ai** | Record, transcribe and summarize every meeting with the only AI meeting assistant built with privacy and security in mind. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/fellow-ai) |
-| **Fellow.ai** | Record, transcribe and summarize every meeting with the only AI meeting assistant built with privacy and security in mind. | ❓ Unknown | [🔗 Visit](https://fellow.app) |
-| **FigJam AI** | AI-powered brainstorming and planning | 🟡 Varies | [🔗 Visit](figjamai) |
-| **Figma AI** | AI-enhanced design collaboration | 🟡 Varies | [🔗 Visit](figmaai) |
+| **FigJam AI** | AI-powered brainstorming and planning | 🟡 Varies | No link yet |
+| **Figma AI** | AI-enhanced design collaboration | 🟡 Varies | [🔗 Visit](https://www.figma.com/ai/) |
 | **Figstack** | AI tool for code explanation, translation between languages, automated documentation generation, and performance analysis with Big O notation. | 🟢 Free | [🔗 Visit](https://figstack.com/) |
 | **Findr** | Search all your apps, at once | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/findr) |
 | **Fireflies.ai** | AI meeting assistant that records, transcribes, and summarizes meetings across platforms like Zoom, Google Meet, and Teams. Features conversation analytics, topic tracking, and CRM integrations. | 🟢 Free | [🔗 Visit](https://fireflies.ai) |
@@ -184,8 +177,8 @@
 | **GetResponse AI Builder** | Email marketing platform with fully functional AI landing page creator. Features AI landing page builder, AI website builder, AI email generator, AI subject line generator, course creator, mobile app, and e-commerce tracking with segmentation. | 🟢 Free | [🔗 Visit](https://www.getresponse.com/) |
 | **GitBook AI** | AI-enhanced documentation platform with intelligent content generation, search, and collaboration features for technical documentation. | 🟢 Free | [🔗 Visit](https://gitbook.com/) |
 | **Github Copilot** | Your AI pair programmer. GitHub Copilot works alongside you directly in your editor, suggesting whole lines or entire functions for you. Powered by OpenAI its trained on billions of lines of public code, saving you time and helping you stay focused. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/github-copilot) |
-| **Glean AI** | AI-powered enterprise search | 🟡 Varies | [🔗 Visit](gleanai) |
-| **Gmelius AI** | AI-powered Gmail automation | 🟡 Varies | [🔗 Visit](gmeliusai) |
+| **Glean AI** | AI-powered enterprise search | 🟡 Varies | No link yet |
+| **Gmelius AI** | AI-powered Gmail automation | 🟡 Varies | No link yet |
 | **GoTranscript** | Human-powered transcription service with AI assistance for high accuracy. Specializes in academic, legal, and medical transcription with native speaker transcriptionists and quality guarantees. | ❓ Unknown | [🔗 Visit](https://gotranscript.com/) |
 | **GodmodeHQ | Custom AI agents for sales** | We are building the AI coworkers of the future, starting with sales. Our AI agents deliver any kind of research on your leads so the outreach is personal on a 1 on 1 level. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/godmodehq) |
 | **Gong.io** | AI conversation analytics for teams | 🟡 Varies | [🔗 Visit](https://gong.io) |
@@ -208,7 +201,7 @@
 | **Helperbird** | Providing personalized support for browsing, reading, and writing on the web. Whether you're reading a movie review or writing an email, Helperbird can make web pages, PDFs, and documents more accessible and productive to meet your needs | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/helperbird) |
 | **Hex** | The most powerful agentic analytics platform for data teams | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/hex-2) |
 | **HeyGen** | One of the companies with highest profile and most impressive product offerings in AI models for video avatars. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/heygen) |
-| **Heyday** | AI knowledge management for teams | 🟡 Varies | [🔗 Visit](heyday) |
+| **Heyday** | AI knowledge management for teams | 🟡 Varies | No link yet |
 | **Hive** | AI project management platform with project-from-prompt capabilities, HiveMind for content generation, automated task creation, text editing and translation, and customizable dashboards. | 🟢 Free | [🔗 Visit](https://hive.com) |
 | **HubSpot** | HubSpot is a developer and marketer of software products for inbound marketing and sales. Marketing, sales, and service software that helps your business grow without compromise. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/hubspot) |
 | **HubSpot Campaign Assistant** | AI-powered tool that generates copy for landing pages, marketing emails, and ads. Features HubSpot's Breeze AI, voice customization for brand and campaign, ad copy tailored to advertising platforms, and easy-to-edit text with drag-and-drop editor. | 🟢 Free | [🔗 Visit](https://www.hubspot.com/) |
@@ -236,7 +229,6 @@
 | **Killer SaaS** | AI-powered productivity solution | 🟡 Varies | [🔗 Visit](https://www.killersaas.com) |
 | **Krisp** | AI meeting assistant focused on audio quality improvement, providing noise cancellation, real-time transcription, accent localization, and operates locally without cloud processing for privacy. | 🟢 Free | [🔗 Visit](https://krisp.ai) |
 | **Krisp** | Krisp is the only AI Meeting Assistant that combines recording, transcription, and breakthrough voice technology — all without bots joining your calls. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/krisp) |
-| **Krisp** | AI noise cancellation and meeting insights | 🟡 Varies | [🔗 Visit](krisp) |
 | **Kronologic** | AI scheduling platform built specifically for sales teams with automated lead scheduling, high-density outreach capabilities, natural language rescheduling, and conversion rate optimization. | ❓ Unknown | [🔗 Visit](https://www.kronologic.ai) |
 | **Landingfolio** | Gallery of best landing page designs for inspiration offering customizable components and templates. Features Figma, Tailwind, Webflow, Vue, and React compatibility with automatic mockup generation across various devices. | 🟢 Free | [🔗 Visit](https://landingfolio.com/) |
 | **Landingi AI** | User-friendly AI landing page builder that streamlines creation and optimization process. Features Smart Sections, Dynamic text replacement, built-in text generator, AI-powered SEO generator, AI-assisted image editing, A/B Testing, and in-app analytics. | 🟢 Free | [🔗 Visit](https://landingi.com/) |
@@ -248,12 +240,12 @@
 | **Limitless** | Limitless is personalized AI powered by what you've seen, said, and heard. It is a web app, a Mac app, a Windows app, and a wearable. | ❓ Unknown | [🔗 Visit](https://limitless.ai) |
 | **Limitless** | Limitless is personalized AI powered by what you've seen, said, and heard. It is a web app, a Mac app, a Windows app, and a wearable. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/limitless) |
 | **Llama 3.1** | Llama 3.1 405B is described as the only 'open' model that rivals GPT-4. The 70B and 8B models are also very capable for their sizes. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/llama-3-1) |
-| **LogSeq** | AI-powered knowledge management | 🟡 Varies | [🔗 Visit](logseq) |
+| **LogSeq** | AI-powered knowledge management | 🟡 Varies | [🔗 Visit](https://logseq.com/) |
 | **Logically** | Logically.app (formerly Afforai) is an award winning, all-in-one workspace for collaborative researching and writing. Many institutions worldwide have partnered with Logically to provide their students and researchers with an easy-to-use platform to manage references, conduct literature reviews, annotate files, take notes, and write papers. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/logically) |
 | **Loom** | Screen recording platform with AI features for automatic naming, section labeling, topic breakdown, and enhanced team awareness with quick sharing capabilities. | 🟢 Free | [🔗 Visit](https://www.loom.com) |
 | **Lovable** | Browser-native AI app builder specialized in React applications with Supabase backends, focusing on production-ready code generation. | 🟢 Free | [🔗 Visit](https://lovable.dev/) |
 | **Lovable** | The world's first AI Full Stack Engineer | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/lovable) |
-| **Lucidchart AI** | AI-enhanced diagramming and flowcharts | 🟡 Varies | [🔗 Visit](lucidchartai) |
+| **Lucidchart AI** | AI-enhanced diagramming and flowcharts | 🟡 Varies | No link yet |
 | **Luciq** | Luciq is the Agentic Observability Platform for Mobile. Our intelligent AI agents detect, prioritize, and resolve issues across the app lifecycle, empowering teams to ship faster, deliver frustration-free sessions, and focus on building what matters. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/luciq) |
 | **MacWhisper** | Quickly and easily transcribe audio files into text with OpenAI's state-of-the-art transcription technology Whisper. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/macwhisper) |
 | **Magic Patterns** | Design your product ideas with AI. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/magic-patterns) |
@@ -267,42 +259,39 @@
 | **MeetMinutes** | MeetMinutes is the 1st Agentic AI Meeting Management tool with Bill Gates' Note-Taking method to capture key points, questions, and tasks. With custom integrations, multilingual support, and your Personal Secretary, it enables teams to be 4x productive. | ❓ Unknown | [🔗 Visit](https://meetminutes.ai) |
 | **MeetMinutes** | MeetMinutes is the 1st Agentic AI Meeting Management tool with Bill Gates' Note-Taking method to capture key points, questions, and tasks. With custom integrations, multilingual support, and your Personal Secretary, it enables teams to be 4x productive. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/meetminutes) |
 | **Mem** | AI-powered note-taking and knowledge management platform that automatically tags and connects notes, provides AI Chat sidebar for querying notes, and offers fast intuitive note creation. | 🟢 Free | [🔗 Visit](https://mem.ai) |
-| **Mem** | AI-powered personal knowledge workspace | 🟡 Varies | [🔗 Visit](mem) |
 | **Merge** | Fast, secure integrations for your products and agents | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/merge-2) |
 | **Merlin** | AI Assistant app and Chrome extension for AI-powered assistance | 🟡 Varies | [🔗 Visit](https://merlin-ai.com) |
 | **Meshcapade** | AI-powered 3D modeling platform focused on human body and avatar creation with advanced mesh generation, realistic rendering, and applications in gaming and VR. | ❓ Unknown | [🔗 Visit](https://meshcapade.com) |
 | **Microsoft Copilot Pro** | AI assistant integrated into Microsoft 365 suite providing email drafting, thread summarization with clickable sources, communication coaching, and cross-application AI features for Office apps. | ❓ Unknown | [🔗 Visit](https://copilot.cloud.microsoft/en-us/copilot-pro) |
 | **Microsoft Power Automate** | Workflow automation tool within Microsoft ecosystem with deep Office 365 integrations, administrative controls, approval workflows, and native connection to Microsoft services. | ❓ Unknown | [🔗 Visit](https://www.microsoft.com/en-us/power-platform/products/power-automate) |
-| **Microsoft Teams AI** | AI-enhanced team collaboration | 🟡 Varies | [🔗 Visit](microsoftteamsai) |
+| **Microsoft Teams AI** | AI-enhanced team collaboration | 🟡 Varies | No link yet |
 | **Midjourney** | Create AI generated images from a text prompt. Create images, paintings, digital art, logos and much more simply by writing a prompt. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/midjourney) |
 | **Midjourney** | Midjourney is an advanced AI-powered tool designed to enhance productivity and streamline workflows. It offers cutting-edge features and capabilities to help users achieve better results faster. | ❓ Unknown | [🔗 Visit](https://futuretools.link/midjourney) |
 | **Migma AI** | AI design platform | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/migma-ai) |
 | **Mintlify** | AI-powered documentation generator that creates living documentation with intelligent search, usage analytics, and multi-model support. | 🟢 Free | [🔗 Visit](https://mintlify.com/) |
-| **Miro AI** | AI-enhanced collaborative whiteboarding | 🟡 Varies | [🔗 Visit](miroai) |
+| **Miro AI** | AI-enhanced collaborative whiteboarding | 🟡 Varies | No link yet |
 | **Missive** | Unified inbox platform integrating email and messages with team collaboration features, AI-powered drafting/editing/summarization/translation, and seamless OpenAI integration. | 🟢 Free | [🔗 Visit](https://missiveapp.com) |
 | **Mistral AI** | Open and portable generative AI for devs and businesses. Committed to empower the AI community with open technology. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/mistral-ai) |
-| **Mixmax** | AI sales communication platform | 🟡 Varies | [🔗 Visit](mixmax) |
-| **Mixmax AI** | AI-enhanced sales communications | 🟡 Varies | [🔗 Visit](mixmaxai) |
+| **Mixmax** | AI sales communication platform | 🟡 Varies | No link yet |
+| **Mixmax AI** | AI-enhanced sales communications | 🟡 Varies | No link yet |
 | **Modal** | A serverless platform designed for running Python code in the cloud, suitable for model fine-tuning, hosting fine-tuned models, big batch jobs, and voice-to-voice AI experiments. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/modal) |
 | **Monday.com AI** | AI-powered productivity solution | 🟡 Varies | [🔗 Visit](https://www.monday.comai.com) |
 | **Monday.com AI** | AI-enhanced work management platform | 🟡 Varies | [🔗 Visit](https://monday.comai) |
 | **Monica AI Podcast** | Free AI podcast generator that transforms various content formats (web pages, YouTube videos, PDFs, text) into podcasts instantly. Features easy content conversion and voice synthesis. | 🟢 Free | [🔗 Visit](https://monica.im/en/ai-podcast) |
 | **Motion** | AI-powered productivity suite offering AI Projects, Tasks, Calendar, Notes, Docs, SOPs, Search, and Reports. Features dynamic scheduling that automatically slots tasks on your calendar based on priorities, deadlines, and team availability. | 🟢 Free | [🔗 Visit](https://www.usemotion.com) |
-| **Mural AI** | AI-powered collaborative workspaces | 🟡 Varies | [🔗 Visit](muralai) |
+| **Mural AI** | AI-powered collaborative workspaces | 🟡 Varies | No link yet |
 | **Murf** | An AI-powered virtual assistant designed to enhance meeting productivity by taking notes, generating action items, and sharing summaries | ❓ Unknown | [🔗 Visit](https://murf.ai/) |
 | **Murf AI** | Professional AI voice generator with 200+ realistic voices across 30+ languages. Offers voice generation for e-learning, podcasts, videos, and business presentations. Features unlimited voice styles, full HD export, and commercial rights. | 🟢 Free | [🔗 Visit](https://murf.ai/) |
 | **NaturalReader** | User-friendly AI text-to-speech application with 200+ voices across 50+ languages. Features LLM-powered multilingual voices, voice cloning, content-aware pronunciation, and accessibility-focused design for educational use. | 🟢 Free | [🔗 Visit](https://www.naturalreaders.com/) |
 | **Nora** | AI development tool | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/nora-5) |
 | **NotebookLM** | AI research assistant that allows users to upload PDF and document sources, then chat with them selectively turning sources on/off to get different answers, perfect for understanding relationships in large datasets. | 🟢 Free | [🔗 Visit](https://notebooklm.google.com) |
-| **Notion** | The all-in-one workspace that combines note-taking, project management, and task organization. It allows you to create customized databases, documents, and calendars. | ❓ Unknown | [🔗 Visit](https://notion.so) |
 | **Notion** | Versatile workspace platform combining databases, note-taking, and collaboration with AI features including text generation, Q&A over workspace data, AI editing tools, and customizable templates. | 🟢 Free | [🔗 Visit](https://notion.so) |
 | **Notion** | The all-in-one workspace that combines note-taking, project management, and task organization. It allows you to create customized databases, documents, and calendars. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/notion) |
 | **Notion AI** | AI-powered workspace | ❓ Unknown | [🔗 Visit](https://notion.so/product/ai) |
-| **Notion AI** | AI-enhanced note-taking and productivity platform | 🟡 Varies | [🔗 Visit](notionai) |
+| **Notion AI** | AI-enhanced note-taking and productivity platform | 🟡 Varies | [🔗 Visit](https://www.notion.com/product/ai) |
 | **Notion AI** | AI-powered productivity solution | 🟡 Varies | [🔗 Visit](https://www.notionai.com) |
 | **Notion Mail** | AI-powered email client integrated into Notion workspace with Auto Label for intelligent inbox filtering, AI-generated email summaries, scheduling capabilities, and customizable templates. | ❓ Unknown | [🔗 Visit](https://www.notion.com/product/mail) |
 | **Novel** | Novel is an open-source Notion-style WYSYWIG editor with AI-powered autocompletions ✨ Built with Next.js Tiptap, OpenAI, and the Vercel AI SDK. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/novel) |
-| **Obsidian** | AI-powered knowledge management | 🟡 Varies | [🔗 Visit](obsidian) |
 | **Obsidian** | AI-powered productivity solution | 🟡 Varies | [🔗 Visit](https://www.obsidian.com) |
 | **OpenAI** | APIs and tools for building AI products. The most powerful platform for building AI products. Build and scale AI experiences powered by industry-leading models and tools. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/openai) |
 | **OpenAI Codex** | OpenAI's advanced code generation model that transforms natural language into functional code across multiple programming languages. | ❓ Unknown | [🔗 Visit](https://openai.com/blog/openai-codex) |
@@ -355,18 +344,17 @@
 | **Replo** | Shopify-focused AI landing page builder ideal for e-commerce businesses. Uses premade templates and AI for color changes, image editing, and copy generation with hundreds of templates, drag-and-drop editor, and A/B testing capabilities. | 🟢 Free | [🔗 Visit](https://www.replo.app/) |
 | **Reply.io** | The multichannel sales engagement platform which automates personal email outreach, calls, and tasks, while Sales can focus on what really matters - closing deals. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/reply-io) |
 | **Rev.com** | Professional transcription service combining AI and human transcriptionists. Offers high accuracy rates, fast turnaround, and specialized services for legal, medical, and academic transcription. | ❓ Unknown | [🔗 Visit](https://www.rev.com/) |
-| **Rewind** | AI record of everything you've seen and heard | 🟡 Varies | [🔗 Visit](rewind) |
+| **Rewind** | AI record of everything you've seen and heard | 🟡 Varies | No link yet |
 | **RightNow AI Code Editor** | AI code editing tool | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/rightnow-ai) |
-| **Roam Research** | AI-enhanced networked thought | 🟡 Varies | [🔗 Visit](roamresearch) |
+| **Roam Research** | AI-enhanced networked thought | 🟡 Varies | [🔗 Visit](https://roamresearch.com/) |
 | **SE Ranking AI Overview Tracker** | AI-powered SEO software focused on tracking Google's AI Overviews with granular analysis. Determines if site appears in AI Overviews for target keywords, compares organic vs AI rankings, and identifies competitors in AI SERPs. | ❓ Unknown | [🔗 Visit](https://www.seranking.com/) |
 | **SQLChat** | AI-powered SQL assistant for database query generation, optimization, and database schema analysis with conversational interface. | 🟢 Free | [🔗 Visit](https://sqlchat.net/) |
 | **SaaS AI Tools** | 400+ AI tools directory to help supercharge creativity and business with daily AI news | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/posts/saas-ai-tools) |
 | **Safurai** | AI-powered debugging assistant that provides real-time bug detection, contextual suggestions, and automated fixes for code improvement. | 🟢 Free | [🔗 Visit](https://www.safurai.com/) |
-| **SaneBox** | AI email management and prioritization | 🟡 Varies | [🔗 Visit](sanebox) |
-| **SaneBox** | AI-powered email organization service that automatically categorizes emails into priority folders, learns from user behavior, and provides smart email management without manual setup. | ❓ Unknown | [🔗 Visit](https://www.sanebox.com) |
+| **SaneBox** | AI-powered email organization service that automatically categorizes emails into priority folders, learns from user behavior, and provides smart email management without manual setup. | 🟡 Varies | [🔗 Visit](https://www.sanebox.com) |
 | **Sanity AI** | Headless CMS with built-in AI features for content creation and management. Features AI content generation, real-time collaboration, structured content models, and AI-powered content suggestions for modern development workflows. | 🟢 Free | [🔗 Visit](https://www.sanity.io/) |
 | **Selenium IDE** | Integrated development environment for Selenium scripts with AI-enhanced recording, playback, and cross-browser testing capabilities. | 🟢 Free | [🔗 Visit](https://www.selenium.dev/selenium-ide/) |
-| **Sembly AI** | AI meeting notes and analytics | 🟡 Varies | [🔗 Visit](semblyai) |
+| **Sembly AI** | AI meeting notes and analytics | 🟡 Varies | No link yet |
 | **Semrush AI SEO Toolkit** | AI SEO platform with comprehensive tools for keyword research, content creation, and performance tracking. Features AI SEO toolkit for tracking LLM mentions, Semrush Copilot for AI dashboard assistance, and content optimization tools. | ❓ Unknown | [🔗 Visit](https://www.semrush.com/) |
 | **Sharpe Labs** | All-in-one, self-custodial DeFi automation platform | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/sharpe-labs) |
 | **Shortwave** | AI-powered email client for Gmail with deep AI search capabilities, thread summarization, natural language scheduling, and AI-generated responses. Integrates deeply with Google Calendar and productivity tools. | 🟢 Free | [🔗 Visit](https://www.shortwave.com) |
@@ -375,7 +363,7 @@
 | **SiteKick** | AI tool that automatically generates landing pages from basic input. Generates copy and adds images based on company name and business/product description with customizable layout, colors, and fonts with integrations to PayPal, Mailchimp, Google Analytics, and Zapier. | 🟢 Free | [🔗 Visit](https://sitekick.co/) |
 | **SkedPal** | AI scheduling assistant specifically designed for time-blocking with customizable 'Time Maps', natural language task input, time budgeting features, and interactive onboarding. | ❓ Unknown | [🔗 Visit](https://skedpal.com) |
 | **Slack** | Team collaboration platform with AI assistant | 🟡 Varies | [🔗 Visit](https://slack.com) |
-| **Slack AI** | AI-powered team communication | 🟡 Varies | [🔗 Visit](slackai) |
+| **Slack AI** | AI-powered team communication | 🟡 Varies | No link yet |
 | **Slidesgo** | AI presentation generator that creates entire presentations from topics, writing tone, and templates with AI image generation, slide customization, and new slide creation. | 🟢 Free | [🔗 Visit](https://slidesgo.com) |
 | **Snyk** | Snyk, the leader in secure AI software development, empowers organizations to build fast and stay secure by unleashing developer productivity and reducing business risk. The company's AI Trust Platform seamlessly integrates into developer and security workflows to accelerate secure software delivery in the AI Era. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/snyk) |
 | **Softr** | No-code platform for building AI-powered applications with database integration, interface creation, workflow automation, and rapid prototyping capabilities. | 🟢 Free | [🔗 Visit](https://softr.io) |
@@ -391,28 +379,24 @@
 | **Stable Diffusion** | Open models in every modality, for everyone, everywhere. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/stable-diffusion) |
 | **Startup Ai Tools Directory** | Best AI Tools Directory in 40+ categories like ai content detection, ai tools like chat gpt, ai lead generator, ai automation | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/startup-ai-tools) |
 | **Strapi AI** | Headless CMS with AI-powered content management capabilities. Features AI content generation, automated content structuring, intelligent content recommendations, and AI-powered search functionality for modern web applications. | 🟢 Free | [🔗 Visit](https://strapi.io/) |
-| **Streak AI** | AI pipeline management in Gmail | 🟡 Varies | [🔗 Visit](streakai) |
+| **Streak AI** | AI pipeline management in Gmail | 🟡 Varies | No link yet |
 | **Structured** | AI calendar app focused on voice-driven planning with smartwatch support, automatic buffer insertion, smart timeline generation, and streamlined mobile-first experience. | 🟢 Free | [🔗 Visit](https://structured.app) |
 | **Studybuddy** | Studybuddy is an AI-powered Chrome extension that boosts productivity and academic performance by automatically completing tests, quizzes, and homework assignments with up to 95% accuracy. | ❓ Unknown | [🔗 Visit](https://studybuddy.ai) |
 | **Sugar Free: Food Scanner** | Sugar detox app | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/sugar-free-food-scanner) |
 | **Suno** | AI music generation platform that creates complete songs with lyrics, varied musical composition, and voice tracks from text prompts with professional quality output. | 🟢 Free | [🔗 Visit](https://suno.com) |
 | **Suno.ai** | You can make great music, whether you're a shower singer or a charting artist. No instrument needed, just imagination. Make your song today at suno.ai 🎧 | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/suno-ai) |
 | **Superchat** | AI Agents for WhatsApp Business, Instagram & Co | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/superchat) |
-| **Superhuman** | AI-powered email client | 🟡 Varies | [🔗 Visit](superhuman) |
-| **Superhuman** | Premium keyboard-driven email client with AI generation capabilities, customizable message snippets, thread summaries, AI-powered search, and powerful keyboard shortcuts for rapid email management. | ❓ Unknown | [🔗 Visit](https://superhuman.com) |
+| **Superhuman** | Premium keyboard-driven email client with AI generation capabilities, customizable message snippets, thread summaries, AI-powered search, and powerful keyboard shortcuts for rapid email management. | 🟡 Varies | [🔗 Visit](https://superhuman.com) |
 | **Superhuman** | The most productive email app ever made. Fly through your inbox, with powerful AI features for writing, summarizing, replying, and searching. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/superhuman) |
 | **Superpowered** | No bots. No recordings. Just really good notes. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/superpowered) |
-| **Superpowered** | No bots. No recordings. Just really good notes. | ❓ Unknown | [🔗 Visit](https://superpowered.com) |
 | **Superpowered** | No bots. No recordings. Just really good notes. | ❓ Unknown | [🔗 Visit](https://superpowered.com) |
 | **Surfer SEO** | Surfer SEO is an advanced AI-powered tool designed to enhance productivity and streamline workflows. It offers cutting-edge features and capabilities to help users achieve better results faster. | ❓ Unknown | [🔗 Visit](https://futuretools.link/surfer-seo) |
 | **Swipe Pages AI** | Conversion-focused landing page builder with AI-powered design companion called Swipe Genie. Features drag-and-drop builder, multi-step forms, templates, analytics, conversion tracking, A/B testing, and dynamic text replacement. | ❓ Unknown | [🔗 Visit](https://swipepages.com/) |
 | **Tableau** | Premier data visualization platform with Tableau AI and Pulse features. Provides automated insights, anomaly detection, drag-and-drop interface, extensive connectivity, and role-based governance. Now part of Salesforce ecosystem. | ❓ Unknown | [🔗 Visit](https://www.tableau.com/) |
 | **Tabnine JetBrains Plugin** | JetBrains plugin for Tabnine bringing enterprise-grade AI code completion and team training capabilities to IntelliJ-based IDEs. | 🟢 Free | [🔗 Visit](https://plugins.jetbrains.com/plugin/13638-tabnine-ai-code-completion) |
 | **Tana** | An AI-native workspace for tech-savvy professionals who want to stay on top of everything—without the busywork. | ❓ Unknown | [🔗 Visit](https://tana.so) |
-| **Tana** | An AI-native workspace for tech-savvy professionals who want to stay on top of everything—without the busywork. | ❓ Unknown | [🔗 Visit](https://tana.so) |
 | **Tana** | An AI-native workspace for tech-savvy professionals who want to stay on top of everything—without the busywork. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/tana) |
-| **Taskade** | AI-powered task and note management | 🟡 Varies | [🔗 Visit](taskade) |
-| **Taskade** | AI-powered productivity solution | 🟡 Varies | [🔗 Visit](https://www.taskade.com) |
+| **Taskade** | AI-powered task and note management | 🟡 Varies | [🔗 Visit](https://www.taskade.com/) |
 | **Taskade AI** | Landing page layout generator that also offers robust team collaboration capabilities. Creates landing page layouts, generates workflows and tasks, allows setting up separate workspaces with user permissions, messaging, video chat, and screen-sharing functionalities. | 🟢 Free | [🔗 Visit](https://taskade.com/) |
 | **Tavus** | One of the companies with highest profile and most impressive product offerings in AI models for video avatars. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/tavus) |
 | **Teal** | AI-powered resume builder focused on job search optimization with experience tracking, target position alignment, earnings tracking, timeline management, and skills matching. | 🟢 Free | [🔗 Visit](https://www.teal.co) |
@@ -427,12 +411,10 @@
 | **Toki** | AI calendar managed through messaging apps like WhatsApp, Telegram, and Apple Messages with multimodal inputs, call reminders, voice note parsing, and image-based scheduling. | 🟢 Free | [🔗 Visit](https://apps.apple.com/us/app/toki-the-ai-calendar/id6557056348) |
 | **Tome** | AI presentation tool that generates outlines from prompts or templates, creates complete presentations, and offers Notion-like editing controls with standard deck editors. | 🟢 Free | [🔗 Visit](https://tome.app) |
 | **Top AI Tools Hub** | Find latest AI Tools with filters to drill down to the exact AI tool you're looking for | ❓ Unknown | [🔗 Visit](https://topaitoolshub.com) |
-| **Top AI Tools Hub** | Find latest AI Tools with filters to drill down to the exact AI tool you're looking for | ❓ Unknown | [🔗 Visit](https://topaitoolshub.com) |
 | **Top AI Tools Hub** | Find latest AI Tools with filters to drill down to the exact AI tool you're looking for | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/top-ai-tools-hub) |
 | **Trace** | A workflow automation platform that routes tasks to the right agent – human or AI. By connecting tools like Slack, Jira and Notion – Trace breaks down existing workflows, spots automation opportunities and embeds AI agents to repetitive tasks. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/trace) |
 | **Tray** | Enterprise low-code automation platform with AI agent builder, data integration capabilities, API management, and robust developer tooling for complex business process automation. | 🟢 Free | [🔗 Visit](https://tray.ai) |
-| **Trello AI** | AI-powered productivity solution | 🟡 Varies | [🔗 Visit](https://www.trelloai.com) |
-| **Trello AI** | AI-enhanced board and card management | 🟡 Varies | [🔗 Visit](trelloai) |
+| **Trello AI** | AI-enhanced board and card management | 🟡 Varies | [🔗 Visit](https://www.trelloai.com) |
 | **Trint** | AI transcription platform with collaborative editing and media management features. Integrates with popular tools and offers both automated transcription and human editing services. | ❓ Unknown | [🔗 Visit](https://trint.com/) |
 | **Typora** | Typora gives you a seamless experience as both a reader and a writer. It removes the preview window, mode switcher, syntax symbols of markdown source code, and all other unnecessary distractions. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/typora) |
 | **Unbounce AI** | Feature-rich AI landing page builder providing customizable templates and AI to generate copy and optimize pages. Features Dynamic text replacement, Smart Traffic AI optimization, A/B testing, pop-ups, and 100+ templates with drag-and-drop tools. | ❓ Unknown | [🔗 Visit](https://unbounce.com/) |
@@ -452,7 +434,6 @@
 | **WellSaid Labs** | Professional-grade AI voice platform focused on business-grade text-to-speech solutions. Offers hundreds of realistic voices, team collaboration features, enterprise security, and integration with creative tools. | ❓ Unknown | [🔗 Visit](https://www.wellsaid.io/) |
 | **Whatagraph** | AI-powered reporting tool that creates accurate, stunning, and scalable SEO reports for clients or executives in seconds. Features one-click integrations with 55+ marketing platforms, AI-powered report generation, and automated report delivery. | 🟢 Free | [🔗 Visit](https://whatagraph.com/) |
 | **Whimsical AI** | AI-powered mind mapping and visualization tool powered by ChatGPT. Creates mind maps, flowcharts, and wireframes from text prompts with collaboration features. | 🟢 Free | [🔗 Visit](https://whimsical.com/ai/ai-mind-maps) |
-| **Whimsical AI** | AI mind mapping and diagrams | 🟡 Varies | [🔗 Visit](whimsicalai) |
 | **Whisper by OpenAI** | A neural net for speech recognition | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/whisper-by-openai) |
 | **Windsurf** | The first agentic IDE. Tomorrow's editor, today. Windsurf is an IDE that enables anyone to collaborate in lockstep with AI. Built by the Codeium team, the Windsurf Editor combines the best of copilot and agent systems to help you ship products faster. | 🟡 Varies | [🔗 Visit](https://www.producthunt.com/products/windsurf) |
 | **Windsurf** | AI-native code editor by Codeium featuring Cascade agent for collaborative coding, comprehensive codebase understanding, and prompt credit system. | 🟢 Free | [🔗 Visit](https://windsurf.com/) |
@@ -472,11 +453,10 @@
 | **Zed** | High-performance code editor with AI features, real-time collaboration, and integrated development environment for modern programming workflows. | 🟢 Free | [🔗 Visit](https://zed.dev/) |
 | **Zed AI** | Integrated AI assistant within Zed editor providing code completion, chat assistance, and intelligent code analysis for enhanced productivity. | 🟢 Free | [🔗 Visit](https://zed.dev/) |
 | **ZipTie.dev** | AI search monitoring tool that tracks brand presence in AI-generated answers across platforms like Google AI Overviews, ChatGPT, and Perplexity. Compares brand performance to competitors for specific keywords and topics. | ❓ Unknown | [🔗 Visit](https://ziptie.dev/) |
-| **Zoom AI Companion** | AI meeting assistant and insights | 🟡 Varies | [🔗 Visit](zoomaicompanion) |
+| **Zoom AI Companion** | AI meeting assistant and insights | 🟡 Varies | No link yet |
 | **genei** | AI-powered research tool with document analysis, summarization capabilities, citation management, and academic research assistance for students and researchers. | ❓ Unknown | [🔗 Visit](https://www.genei.io) |
 | **n8n** | Open-source workflow automation tool with self-hosting options, broad integration capabilities, advanced technical features, and flexible deployment for engineers and developers. | 🟢 Free | [🔗 Visit](https://n8n.io) |
-| **tl;dv** | Have fewer, more focused live meetings. Highlight and share relevant meeting moments on the fly. Keep your team always in the loop. | ❓ Unknown | [🔗 Visit](https://tldv.io) |
-| **tl;dv** | AI-powered meeting assistant with robust search capabilities across meeting recordings, detailed reporting features, AI-generated meeting reports, and easy sharing to collaboration tools. | 🟢 Free | [🔗 Visit](https://tldv.io/ai-meeting-assistant) |
+| **tl;dv** | AI-powered meeting assistant with robust search capabilities across meeting recordings, detailed reporting features, AI-generated meeting reports, and easy sharing to collaboration tools. | 🟢 Free | [🔗 Visit](https://tldv.io) |
 
 ---
 
