@@ -4,7 +4,7 @@
 
 ¡Gracias por su interés en la versión en español del Directorio de Herramientas de IA!
 
-Debido al tamaño masivo del conjunto de datos (más de 6,638 herramientas), traducir todas las descripciones de las herramientas es un proceso que consume mucho tiempo. Actualmente estamos trabajando en la traducción del catálogo completo.
+Debido al tamaño masivo del conjunto de datos (más de 5,300 herramientas), traducir todas las descripciones de las herramientas es un proceso que consume mucho tiempo. Actualmente estamos trabajando en la traducción del catálogo completo.
 
 Mientras tanto, consulte el [README en inglés](../README.md) para obtener la lista completa y categorizada de herramientas.
 

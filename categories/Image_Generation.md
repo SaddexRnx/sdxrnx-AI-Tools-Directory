@@ -32,24 +32,19 @@
 | **AI Tool 68** | AI Tool 68 is an advanced AI-powered tool designed to enhance productivity and streamline workflows. It offers cutting-edge features and capabilities to help users achieve better results faster. | ❓ Unknown | [🔗 Visit](https://futuretools.link/ai-tool-68) |
 | **AI Tool 80** | AI Tool 80 is an advanced AI-powered tool designed to enhance productivity and streamline workflows. It offers cutting-edge features and capabilities to help users achieve better results faster. | ❓ Unknown | [🔗 Visit](https://futuretools.link/ai-tool-80) |
 | **AI Tool 92** | AI Tool 92 is an advanced AI-powered tool designed to enhance productivity and streamline workflows. It offers cutting-edge features and capabilities to help users achieve better results faster. | ❓ Unknown | [🔗 Visit](https://futuretools.link/ai-tool-92) |
-| **Adobe Firefly** | Adobe's creative generative AI models | 🟡 Varies | [🔗 Visit](adobefirefly) |
+| **Adobe Firefly** | Adobe's creative generative AI models | 🟡 Varies | [🔗 Visit](https://www.adobe.com/products/firefly.html) |
 | **Adobe Photoshop** | Master image editing, AI, 3D design, and more. | 🔴 Paid | [🔗 Visit](https://www.adobe.com/products/photoshop.html) |
 | **Artbreeder** | Collaborative AI art creation | ❓ Unknown | [🔗 Visit](https://artbreeder.com) |
 | **Autodraw** | AI-enhanced sketching tool transforms doodles into polished art. | 🟢 Free | [🔗 Visit](https://autodraw.com/) |
 | **Big Vision** | Official codebase used to develop Vision Transformer, SigLIP, MLP-Mixer, LiT and more | ❓ Unknown | [🔗 Visit](https://github.com/google-research/big_vision) |
-| **Big Vision** | Official codebase used to develop Vision Transformer, SigLIP, MLP-Mixer, LiT and more | ❓ Unknown | [🔗 Visit](https://github.com/google-research/big_vision) |
 | **Civitai** | A community noted as a good starting point for learning about image and video models. | ❓ Unknown | [🔗 Visit](https://civitai.com) |
 | **Claude AI** | Advanced AI assistant designed for a variety of tasks | ❓ Unknown | [🔗 Visit](https://topai.tools/t/claude) |
-| **Craiyon** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://www.craiyon.com) |
-| **Craiyon** | Free AI image generator | 🟢 Free | [🔗 Visit](https://craiyon.com) |
-| **Craiyon** | Free AI image generator from text prompts | 🟡 Varies | [🔗 Visit](craiyon) |
+| **Craiyon** | Free AI image generator from text prompts | 🟡 Varies | [🔗 Visit](https://www.craiyon.com) |
 | **Cross Designs** | Create Sacred Cross Artwork with AI Technology | ❓ Unknown | [🔗 Visit](https://freeaitool.ai/tool/cross-designs) |
-| **DALL-E 2** | OpenAI's previous generation image generator | 🟡 Varies | [🔗 Visit](dall-e2) |
-| **DALL-E 3** | OpenAI's advanced text-to-image generation model | 🟡 Varies | [🔗 Visit](dall-e3) |
-| **DALL-E 3** | OpenAI image generation model | ❓ Unknown | [🔗 Visit](https://openai.com/dall-e-3) |
+| **DALL-E 2** | OpenAI's previous generation image generator | 🟡 Varies | [🔗 Visit](https://openai.com/dall-e-2) |
+| **DALL-E 3** | OpenAI's advanced text-to-image generation model | 🟡 Varies | [🔗 Visit](https://openai.com/dall-e-3) |
 | **DALL-E 3** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://www.dall-e3.com) |
-| **DeepAI** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://www.deepai.com) |
-| **DeepAI** | API and tools for AI image generation | 🟡 Varies | [🔗 Visit](deepai) |
+| **DeepAI** | API and tools for AI image generation | 🟡 Varies | [🔗 Visit](https://www.deepai.com) |
 | **DreamStudio** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://www.dreamstudio.com) |
 | **DreamStudio** | Stability AI official interface | ❓ Unknown | [🔗 Visit](https://dreamstudio.ai) |
 | **Face Analysis API** | Offers advanced deep learning technology for automating face image processing. | ❓ Unknown | [🔗 Visit](https://face-analysis-api.com) |
@@ -65,56 +60,41 @@
 | **Imagecolorizer** | Revitalize old photos with AI-driven colorization and restoration effortlessly. | 🟢 Free | [🔗 Visit](https://imagecolorizer.com/) |
 | **ImagesArt.ai** | Create Perfect AI Art Prompts and Generate Stunning Images | ❓ Unknown | [🔗 Visit](https://freeaitool.ai/tool/imagesart-ai) |
 | **Komiko** | Create Professional Comics and Anime with AI | ❓ Unknown | [🔗 Visit](https://freeaitool.ai/tool/komiko) |
-| **Leonardo AI** | AI art generator with advanced customization | 🟡 Varies | [🔗 Visit](leonardoai) |
-| **Leonardo AI** | AI creative platform for visual assets | ❓ Unknown | [🔗 Visit](https://leonardo.ai) |
+| **Leonardo AI** | AI art generator with advanced customization | 🟡 Varies | [🔗 Visit](https://leonardo.ai/) |
 | **Leonardo AI** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://www.leonardoai.com) |
 | **Luminar NEO** | AI-powered photo editor with automated sky replacement, portrait retouching, and lighting adjustment tools for Mac and Windows users seeking faster editing workflows | ❓ Unknown | [🔗 Visit](https://link.aitoolsdirectory.com/luminar-ai) |
 | **Luminar Neo** | Revolutionize photo editing with AI-driven, user-friendly tools. | 🔴 Paid | [🔗 Visit](https://skylum.com/luminar-ai) |
 | **Magic Studio** | Unleash AI to edit, upscale, and create images effortlessly. | ❓ Unknown | [🔗 Visit](https://magicstudio.com/) |
 | **Microsoft Computer Vision Recipes** | Best Practices, code samples, and documentation for Computer Vision | ❓ Unknown | [🔗 Visit](https://github.com/microsoft/computervision-recipes) |
-| **Microsoft Computer Vision Recipes** | Best Practices, code samples, and documentation for Computer Vision | ❓ Unknown | [🔗 Visit](https://github.com/microsoft/computervision-recipes) |
-| **Midjourney** | AI art generator for stunning images | ❓ Unknown | [🔗 Visit](https://midjourney.com) |
-| **Midjourney** | Unlock true digital artistry. | 🔴 Paid | [🔗 Visit](https://www.midjourney.com/home/) |
-| **Midjourney** | Leading AI art generator creating stunning images | 🟡 Varies | [🔗 Visit](midjourney) |
+| **Midjourney** | Leading AI art generator creating stunning images | 🔴 Paid | [🔗 Visit](https://midjourney.com) |
 | **Midjourney SREF Codes** | Enhance Your Midjourney Images with Style Reference Codes | ❓ Unknown | [🔗 Visit](https://freeaitool.ai/tool/midjourney-sref-codes) |
 | **MyFaceSwap AI** | Free Online Face Swapping and Lip Sync for Videos | ❓ Unknown | [🔗 Visit](https://freeaitool.ai/tool/myfaceswap-ai) |
-| **NightCafe** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://www.nightcafe.com) |
-| **NightCafe** | AI art generator with multiple AI models | 🟡 Varies | [🔗 Visit](nightcafe) |
+| **NightCafe** | AI art generator with multiple AI models | 🟡 Varies | [🔗 Visit](https://www.nightcafe.com) |
 | **Nightcafe** | AI art generator with multiple algorithms | ❓ Unknown | [🔗 Visit](https://nightcafe.studio) |
 | **Object Detection API** | Offers advanced image analysis with accurate object type detection, predicting categories. | ❓ Unknown | [🔗 Visit](https://object-detection-api.com) |
 | **OctoComics** | Versatile AI Art Creation Platform with Advanced Control Features | ❓ Unknown | [🔗 Visit](https://freeaitool.ai/tool/octocomics) |
 | **OpenCV** | Open source computer vision library | ❓ Unknown | [🔗 Visit](https://opencv.org/) |
 | **PixMaker AI** | AI-driven tool transforms design with seamless image editing. | ❓ Unknown | [🔗 Visit](https://pixmaker.ai/) |
-| **Playground AI** | Free AI image creator | ❓ Unknown | [🔗 Visit](https://playgroundai.com) |
-| **Playground AI** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://www.playgroundai.com) |
-| **PyTorch Vision** | Datasets, Transforms and Models specific to Computer Vision | ❓ Unknown | [🔗 Visit](https://pytorch.org/vision) |
+| **Playground AI** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://playgroundai.com) |
 | **PyTorch Vision** | Datasets, Transforms and Models specific to Computer Vision | ❓ Unknown | [🔗 Visit](https://pytorch.org/vision) |
 | **REimagine Home** | Generative AI to redesign any room in seconds | 🟢 Free | [🔗 Visit](https://www.reimaginehome.ai/) |
 | **Remove.bg** | AI-powered background removal tool for images with automatic processing. | ❓ Unknown | [🔗 Visit](https://www.remove.bg/) |
 | **Scenic** | A Jax Library for Computer Vision Research and Beyond | ❓ Unknown | [🔗 Visit](https://openaccess.thecvf.com/content/CVPR2022/html/Dehghani_Scenic_A_JAX_Library_for_Computer_Vision_Research_and_Beyond_CVPR_2022_paper.html) |
-| **Scenic** | A Jax Library for Computer Vision Research and Beyond | ❓ Unknown | [🔗 Visit](https://openaccess.thecvf.com/content/CVPR2022/html/Dehghani_Scenic_A_JAX_Library_for_Computer_Vision_Research_and_Beyond_CVPR_2022_paper.html) |
 | **Scribble Diffusion** | Turn doodles into digital masterpieces with AI-powered Scribble Diffusion. | 🟢 Free | [🔗 Visit](https://scribblediffusion.com/) |
 | **Segment Anything** | Segment Anything Model 2 (SAM 2) - A foundation model towards solving promptable visual segmentation in images and videos | ❓ Unknown | [🔗 Visit](https://segment-anything.com/) |
-| **Segment Anything** | Segment Anything Model 2 (SAM 2) - A foundation model towards solving promptable visual segmentation in images and videos | ❓ Unknown | [🔗 Visit](https://segment-anything.com/) |
 | **Snap My Baby** | AI-Powered Baby Photography Made Simple | ❓ Unknown | [🔗 Visit](https://freeaitool.ai/tool/snap-my-baby) |
-| **Stable Diffusion** | Open-source image generation | 🟢 Free | [🔗 Visit](https://stability.ai) |
-| **Stable Diffusion** | Open source text-to-image generation model | 🟡 Varies | [🔗 Visit](stablediffusion) |
+| **Stable Diffusion** | Open source text-to-image generation model | 🟢 Free | [🔗 Visit](https://stability.ai) |
 | **Stable Diffusion** | AI-powered image generation solution | 🟡 Varies | [🔗 Visit](https://www.stablediffusion.com) |
-| **Stable Diffusion XL** | Enhanced version of Stable Diffusion | 🟡 Varies | [🔗 Visit](stablediffusionxl) |
-| **Startup Ai Tools Directory** | Best AI Tools Directory in 40+ categories like ai content detection, ai tools like chat gpt, ai lead generator, ai automation | ❓ Unknown | [🔗 Visit](https://startup.tools) |
+| **Stable Diffusion XL** | Enhanced version of Stable Diffusion | 🟡 Varies | [🔗 Visit](https://stabilityai.com) |
 | **Startup Ai Tools Directory** | Best AI Tools Directory in 40+ categories like ai content detection, ai tools like chat gpt, ai lead generator, ai automation | ❓ Unknown | [🔗 Visit](https://startup.tools) |
 | **Stockimg AI** | AI-driven tool for effortless design and content creation. | ❓ Unknown | [🔗 Visit](https://stockimg.ai/) |
-| **Swin Transformer** | Official implementation of Swin Transformer: Hierarchical Vision Transformer using Shifted Windows | ❓ Unknown | [🔗 Visit](https://arxiv.org/abs/2103.14030) |
 | **Swin Transformer** | Official implementation of Swin Transformer: Hierarchical Vision Transformer using Shifted Windows | ❓ Unknown | [🔗 Visit](https://arxiv.org/abs/2103.14030) |
 | **TattooPRO AI** | Transform Your Ideas into Professional Tattoo Designs with AI | ❓ Unknown | [🔗 Visit](https://freeaitool.ai/tool/tattoopro-ai) |
 | **ThumbnailAI** | Maximize clicks with AI-driven thumbnail effectiveness ratings. | 🟢 Free | [🔗 Visit](https://thumbnail-ai.ybouane.com/) |
 | **Topaz Labs** | AI-enhanced photo, video editing; local, secure processing. | ❓ Unknown | [🔗 Visit](https://www.topazlabs.com/) |
 | **Ultralytics** | Ultralytics YOLO - Cutting-edge, state-of-the-art YOLO models built on years of foundational research in computer vision and AI | ❓ Unknown | [🔗 Visit](https://www.ultralytics.com/) |
-| **Ultralytics** | Ultralytics YOLO - Cutting-edge, state-of-the-art YOLO models built on years of foundational research in computer vision and AI | ❓ Unknown | [🔗 Visit](https://www.ultralytics.com/) |
-| **Vision Transformer** | Repository releasing models and fine-tuning code for Vision Transformer and MLP-Mixer architectures | ❓ Unknown | [🔗 Visit](https://arxiv.org/abs/2010.11929) |
 | **Vision Transformer** | Repository releasing models and fine-tuning code for Vision Transformer and MLP-Mixer architectures | ❓ Unknown | [🔗 Visit](https://arxiv.org/abs/2010.11929) |
 | **YOLO** | Real-time object detection system | ❓ Unknown | [🔗 Visit](https://ultralytics.com/yolo) |
-| **YOLOv5** | YOLOv5 - A cutting-edge, state-of-the-art computer vision model for object detection, image segmentation, and image classification | ❓ Unknown | [🔗 Visit](https://docs.ultralytics.com/yolov5/) |
 | **YOLOv5** | YOLOv5 - A cutting-edge, state-of-the-art computer vision model for object detection, image segmentation, and image classification | ❓ Unknown | [🔗 Visit](https://docs.ultralytics.com/yolov5/) |
 | **convnext-base-224** | ConvNeXt base model - modernized CNN architecture competitive with transformers. | ❓ Unknown | [🔗 Visit](https://huggingface.co/facebook/convnext-base-224) |
 | **detectron2** | Detectron2 is a platform for object detection, segmentation and other visual recognition tasks. | ❓ Unknown | [🔗 Visit](https://detectron2.readthedocs.io/en/latest/) |

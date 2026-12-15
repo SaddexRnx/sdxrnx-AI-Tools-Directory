@@ -89,7 +89,6 @@
 | **INSTANT DATA SCRAPER** | Free AI-powered data extraction with Excel/CSV export capabilities. | 🟢 Free | [🔗 Visit](https://instant-datascraper.com/) |
 | **Jupyter Notebooks** | Open-source web application for creating and sharing documents with live code, equations, visualizations, and narrative text. Supports multiple programming languages including Python, R, and Julia. | 🟢 Free | [🔗 Visit](https://jupyter.org/) |
 | **KNIME** | Open-source analytics platform with visual workflow editor, built-in machine learning, and integration with Python, R, TensorFlow, and Spark. Popular for no-code data science and analytics workflows. | 🟢 Free | [🔗 Visit](https://www.knime.com/) |
-| **KNIME** | Open-source data analytics platform for creating visual workflows. | ❓ Unknown | [🔗 Visit](https://www.knime.com/) |
 | **Klipfolio** | Real-time dashboard platform with easy integrations and cloud-based architecture. Designed for startups and SMBs to create and share interactive dashboards across teams. | 🟢 Free | [🔗 Visit](https://www.klipfolio.com/) |
 | **Liminary** | AI knowledge management tool that proactively surfaces relevant saved information while you work, helping researchers, consultants, and analysts turn information overload into actionable insights without manual searching | ❓ Unknown | [🔗 Visit](https://liminary.io/?utm_source=aitoolsdirectory) |
 | **Looker (Google Cloud)** | Cloud-native business intelligence platform with LookML modeling, embedded analytics, and real-time connectivity. Strong integration with Google Cloud services and scalable for startups to enterprises. | ❓ Unknown | [🔗 Visit](https://cloud.google.com/looker) |
@@ -104,7 +103,7 @@
 | **Modin** | Specialized AI tool for data analysis applications | ❓ Unknown | [🔗 Visit](https://modin.com) |
 | **Napkin AI** | AI tool for generating infographics from data. | ❓ Unknown | [🔗 Visit](https://napkin.ai/) |
 | **NumPy** | Specialized AI tool for data analysis applications | ❓ Unknown | [🔗 Visit](https://numpy.com) |
-| **Observable Plot** | Data visualization and plotting library for research applications | ❓ Unknown | [🔗 Visit](https://observable plot.com) |
+| **Observable Plot** | Data visualization and plotting library for research applications | ❓ Unknown | No link yet |
 | **Optimizely** | Experimentation platform for A/B testing, multivariate testing, and feature flagging. Features statistical significance, real-time results, and integration with analytics platforms for data-driven decisions. | ❓ Unknown | [🔗 Visit](https://optimizely.com/) |
 | **Oracle Analytics Cloud** | AI-powered business intelligence solution integrated with Oracle ecosystem. Offers machine learning capabilities, embedded analytics, and autonomous database integration. | ❓ Unknown | [🔗 Visit](https://www.oracle.com/solutions/business-analytics/) |
 | **Palantir Foundry** | Enterprise data platform for data integration, analytics, and AI applications. Features data modeling, workflow orchestration, and applications built on unified data foundation for complex enterprise use cases. | ❓ Unknown | [🔗 Visit](https://palantir.com/platforms/foundry) |

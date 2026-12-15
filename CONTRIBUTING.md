@@ -59,7 +59,7 @@ The repository aims to be fully multilingual. If you are a native speaker of one
 
 ### 1. Translate the Tool Data
 
-We need help translating the `name` and `description` fields for all tools. This is a large task, so please contact the maintainer on Telegram to coordinate the effort: **@saddex.x**
+We need help translating the `name` and `description` fields for all tools. This is a large task, so please contact the maintainer on Telegram to coordinate the effort: **@Saddex_x**
 
 ### 2. Translate Documentation
 
