@@ -7,10 +7,10 @@
 | [音频与音乐](../categories/Audio_Music.md) | 19 |
 | [自动化与智能体](../categories/Automation_Agents.md) | 28 |
 | [商业与金融](../categories/Business_Finance.md) | 58 |
-| [编程与开发](../categories/Coding_Development.md) | 188 |
+| [编程与开发](../categories/Coding_Development.md) | 189 |
 | [客服与聊天](../categories/Customer_Service_Chat.md) | 21 |
 | [数据与分析](../categories/Data_Analytics.md) | 83 |
-| [设计与用户体验](../categories/Design_UX.md) | 72 |
+| [设计与用户体验](../categories/Design_UX.md) | 73 |
 | [图像生成](../categories/Image_Generation.md) | 52 |
 | [效率与助手](../categories/Productivity_Assistant.md) | 375 |
 | [研究与教育](../categories/Research_Education.md) | 45 |

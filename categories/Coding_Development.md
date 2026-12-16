@@ -1,9 +1,10 @@
 # Coding & Development
 
-188 tools. [Back to all categories](../README.md)
+189 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
+| **10Web** | Builds and hosts WordPress websites from a short text prompt. | Varies | [Visit](https://10web.io/) |
 | **agent-qa** | Tests web and mobile apps from plain-English instructions and remembers what worked in earlier runs. | Unknown | [Visit](https://vostride.com/) |
 | **Ahrefs AI** |  | Free | [Visit](https://futuretools.link/ahrefs-ai) |
 | **AI Commits** | Git commit message generator using AI to create meaningful, standardized commit messages based on code changes and diffs. | Free | [Visit](https://ai-commits.com/) |

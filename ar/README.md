@@ -9,10 +9,10 @@
 | [الصوت والموسيقى](../categories/Audio_Music.md) | 19 |
 | [الأتمتة والوكلاء](../categories/Automation_Agents.md) | 28 |
 | [الأعمال والمالية](../categories/Business_Finance.md) | 58 |
-| [البرمجة والتطوير](../categories/Coding_Development.md) | 188 |
+| [البرمجة والتطوير](../categories/Coding_Development.md) | 189 |
 | [خدمة العملاء والمحادثة](../categories/Customer_Service_Chat.md) | 21 |
 | [البيانات والتحليلات](../categories/Data_Analytics.md) | 83 |
-| [التصميم وتجربة المستخدم](../categories/Design_UX.md) | 72 |
+| [التصميم وتجربة المستخدم](../categories/Design_UX.md) | 73 |
 | [توليد الصور](../categories/Image_Generation.md) | 52 |
 | [الإنتاجية والمساعدون](../categories/Productivity_Assistant.md) | 375 |
 | [البحث والتعليم](../categories/Research_Education.md) | 45 |
