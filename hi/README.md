@@ -1,17 +1,24 @@
-🌍 हिन्दी (Hindi) - AI उपकरण निर्देशिका
+# AI टूल डायरेक्टरी
 
-## 🚧 काम प्रगति पर है
+3,200 से ज़्यादा AI टूल, उनके काम के हिसाब से बाँटे गए। टूल के नाम और विवरण अंग्रेज़ी में हैं।
 
-AI उपकरण निर्देशिका के हिन्दी संस्करण में आपकी रुचि के लिए धन्यवाद!
+| श्रेणी | टूल |
+| :--- | ---: |
+| [ऑडियो और संगीत](../categories/Audio_Music.md) | 19 |
+| [ऑटोमेशन और एजेंट](../categories/Automation_Agents.md) | 27 |
+| [व्यापार और वित्त](../categories/Business_Finance.md) | 58 |
+| [कोडिंग और डेवलपमेंट](../categories/Coding_Development.md) | 187 |
+| [ग्राहक सेवा और चैट](../categories/Customer_Service_Chat.md) | 21 |
+| [डेटा और एनालिटिक्स](../categories/Data_Analytics.md) | 83 |
+| [डिज़ाइन और UX](../categories/Design_UX.md) | 72 |
+| [इमेज बनाना](../categories/Image_Generation.md) | 52 |
+| [उत्पादकता और सहायक](../categories/Productivity_Assistant.md) | 375 |
+| [शोध और शिक्षा](../categories/Research_Education.md) | 45 |
+| [बिक्री और मार्केटिंग](../categories/Sales_Marketing.md) | 13 |
+| [वीडियो और एनिमेशन](../categories/Video_Animation.md) | 70 |
+| [लेखन और कंटेंट](../categories/Writing_Content.md) | 69 |
+| [अन्य](../categories/Miscellaneous.md) | 2,110 |
 
-डेटासेट के विशाल आकार (6,600 से अधिक उपकरण) के कारण, सभी उपकरण विवरणों का अनुवाद करने में काफी समय लगता है। हम वर्तमान में संपूर्ण कैटलॉग का अनुवाद करने पर काम कर रहे हैं।
+कोई टूल जोड़ना है या लिंक ठीक करना है? [GitHub पर issue खोलें](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose) या मुझे यहाँ लिखें: [Telegram](https://t.me/Saddex_x).
 
-इस बीच, उपकरणों की पूरी, वर्गीकृत सूची के लिए कृपया [अंग्रेजी README](../README.md) देखें।
-
----
-
-## 🤝 योगदान और संपर्क
-
-यह एक सामुदायिक प्रयास है! हमें उपकरण के नाम और विवरण का अनुवाद करने में आपकी सहायता प्राप्त करके खुशी होगी।
-
-यदि आप एक मूल वक्ता हैं और अनुवाद के प्रयास में योगदान करना चाहते हैं, तो कृपया टेलीग्राम पर अनुरक्षक से संपर्क करें: [**Saddex__x**](https://t.me/Saddex_x)
+[अंग्रेज़ी सूची](../README.md)

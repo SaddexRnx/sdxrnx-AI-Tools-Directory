@@ -1,39 +1,49 @@
 # AI Tools Directory
 
-A categorized list of about 6,600 AI tools, organized so you can find something by what it does instead of scrolling through an alphabetical dump.
+About 3,200 AI tools, sorted by what they do, so you can find one without scrolling through an alphabetical dump.
 
-The full searchable catalog (59k+ tools) is at [sdxrnx.site](https://sdxrnx.site). This repo is a smaller curated subset.
-
-## About
-
-I put this together for myself, then kept adding tools until it turned into a proper directory. The full searchable version lives on my site because GitHub was never meant to hold sixty thousand links. I'm Saddek, a developer in Algeria. More at [saddexrnx.github.io](https://saddexrnx.github.io) and [@Saddex_x](https://t.me/Saddex_x) on Telegram.
-
-## Languages
-
-| English | العربية | 中文 | हिन्दी | Español | Français |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [English](./README.md) | [العربية](./ar/README.md) | [中文](./zh/README.md) | [हिन्दी](./hi/README.md) | [Español](./es/README.md) | [Français](./fr/README.md) |
+[العربية](./ar/README.md) · [中文](./zh/README.md) · [हिन्दी](./hi/README.md) · [Español](./es/README.md) · [Français](./fr/README.md)
 
 ## Categories
 
-Each category has its own page with the full list of tools in it.
+| Category | Tools |
+| :--- | ---: |
+| [Audio & Music](./categories/Audio_Music.md) | 19 |
+| [Automation & Agents](./categories/Automation_Agents.md) | 27 |
+| [Business & Finance](./categories/Business_Finance.md) | 58 |
+| [Coding & Development](./categories/Coding_Development.md) | 187 |
+| [Customer Service & Chat](./categories/Customer_Service_Chat.md) | 21 |
+| [Data & Analytics](./categories/Data_Analytics.md) | 83 |
+| [Design & UX](./categories/Design_UX.md) | 72 |
+| [Image Generation](./categories/Image_Generation.md) | 52 |
+| [Productivity & Assistant](./categories/Productivity_Assistant.md) | 375 |
+| [Research & Education](./categories/Research_Education.md) | 45 |
+| [Sales & Marketing](./categories/Sales_Marketing.md) | 13 |
+| [Video & Animation](./categories/Video_Animation.md) | 70 |
+| [Writing & Content](./categories/Writing_Content.md) | 69 |
+| [Miscellaneous](./categories/Miscellaneous.md) | 2,110 |
 
-| | | |
-| :---: | :---: | :---: |
-| [Audio & Music](./categories/Audio_Music.md) | [Automation & Agents](./categories/Automation_Agents.md) | [Business & Finance](./categories/Business_Finance.md) |
-| [Coding & Development](./categories/Coding_Development.md) | [Customer Service & Chat](./categories/Customer_Service_Chat.md) | [Data & Analytics](./categories/Data_Analytics.md) |
-| [Design & UX](./categories/Design_UX.md) | [Image Generation](./categories/Image_Generation.md) | [Miscellaneous](./categories/Miscellaneous.md) |
-| [Productivity & Assistant](./categories/Productivity_Assistant.md) | [Research & Education](./categories/Research_Education.md) | [Sales & Marketing](./categories/Sales_Marketing.md) |
-| [Video & Animation](./categories/Video_Animation.md) | [Writing & Content](./categories/Writing_Content.md) | |
+Looking for something specific? Press `t` on the repository page to search files, or use GitHub's search box with the tool's name.
 
-## Adding or fixing a tool
+## What to expect
 
-If a tool is missing or a link is dead, open a pull request or an issue. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the format.
+- Each entry has a name, a short description, a price hint and a link.
+- **Miscellaneous is big.** It holds open models from Hugging Face and tools nobody has sorted yet. Moving some to a proper category is the most useful help you can give.
+- Links go to other people's sites. Being listed isn't an endorsement, and prices change, so check before you pay.
+- The menus are translated into five languages. Tool descriptions are in English.
 
-## A note on the listings
+## Add or fix a tool
 
-These are just links to tools made by other people. Being listed here is not an endorsement, and we do not host any of them. Follow the links at your own risk.
+[Open an issue](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose), or edit the category page yourself. [CONTRIBUTING.md](./CONTRIBUTING.md) shows the format.
 
-## Contact
+`python3 scripts/clean.py` sorts every page, removes duplicates and updates the counts.
 
-Questions or suggestions: [@Saddex_x](https://t.me/Saddex_x) on Telegram.
+## Use the data
+
+[`all_tools_translated_sample.json`](./all_tools_translated_sample.json) is a small sample of entries with translations, for anyone who wants to build on it.
+
+## About
+
+I started this list for myself and kept adding to it. I'm Saddek, a developer in Algeria. More at [saddexrnx.github.io](https://saddexrnx.github.io), or write to me on [Telegram](https://t.me/Saddex_x).
+
+Released under the [MIT license](./LICENSE).

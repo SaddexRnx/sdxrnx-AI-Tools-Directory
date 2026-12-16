@@ -1,17 +1,24 @@
-🌍 Español - Directorio de Herramientas de IA
+# Directorio de herramientas de IA
 
-## 🚧 Trabajo en Progreso
+Más de 3200 herramientas de IA, ordenadas por lo que hacen. Los nombres y las descripciones están en inglés.
 
-¡Gracias por su interés en la versión en español del Directorio de Herramientas de IA!
+| Categoría | Herramientas |
+| :--- | ---: |
+| [Audio y música](../categories/Audio_Music.md) | 19 |
+| [Automatización y agentes](../categories/Automation_Agents.md) | 27 |
+| [Negocios y finanzas](../categories/Business_Finance.md) | 58 |
+| [Programación y desarrollo](../categories/Coding_Development.md) | 187 |
+| [Atención al cliente y chat](../categories/Customer_Service_Chat.md) | 21 |
+| [Datos y analítica](../categories/Data_Analytics.md) | 83 |
+| [Diseño y UX](../categories/Design_UX.md) | 72 |
+| [Generación de imágenes](../categories/Image_Generation.md) | 52 |
+| [Productividad y asistentes](../categories/Productivity_Assistant.md) | 375 |
+| [Investigación y educación](../categories/Research_Education.md) | 45 |
+| [Ventas y marketing](../categories/Sales_Marketing.md) | 13 |
+| [Vídeo y animación](../categories/Video_Animation.md) | 70 |
+| [Escritura y contenido](../categories/Writing_Content.md) | 69 |
+| [Varios](../categories/Miscellaneous.md) | 2,110 |
 
-Debido al tamaño masivo del conjunto de datos (más de 6,638 herramientas), traducir todas las descripciones de las herramientas es un proceso que consume mucho tiempo. Actualmente estamos trabajando en la traducción del catálogo completo.
+¿Quieres añadir una herramienta o corregir un enlace? [Abre un issue en GitHub](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose) o escríbeme por [Telegram](https://t.me/Saddex_x).
 
-Mientras tanto, consulte el [README en inglés](../README.md) para obtener la lista completa y categorizada de herramientas.
-
----
-
-## 🤝 Contribución y Contacto
-
-¡Este es un esfuerzo impulsado por la comunidad! Estaríamos encantados de recibir su ayuda para traducir los nombres y descripciones de las herramientas.
-
-Si es un hablante nativo y desea contribuir al esfuerzo de traducción, comuníquese con el encargado de mantenimiento en Telegram: [**Saddex__x**](https://t.me/Saddex_x)
+[Índice en inglés](../README.md)
