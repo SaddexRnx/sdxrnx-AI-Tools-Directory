@@ -1,9 +1,10 @@
 # Design & UX
 
-72 tools. [Back to all categories](../README.md)
+73 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
+| **3DFY.ai** | Makes 3D models from text descriptions. | Unknown | [Visit](https://3dfy.ai/) |
 | **Adobe Creative Cloud AI** | AI-enhanced Adobe creative applications | Varies | No link yet |
 | **Adobe Sensei** | AI integration in popular design software providing enhanced features for web designers. Automates image resizing, intelligent cropping, content-aware fill, and generates design suggestions and recommendations across Adobe Creative Cloud applications. | Unknown | [Visit](https://www.adobe.com/sensei.html) |
 | **AI Logo Maker** | AI-powered logo design generator | Varies | No link yet |
