@@ -1,17 +1,24 @@
-🌍 中文 (普通话) - AI 工具目录
+# AI 工具目录
 
-## 🚧 正在进行中
+3,200 多个 AI 工具，按用途分类。 工具名称和说明为英文。
 
-感谢您对 AI 工具目录中文版本的关注！
+| 类别 | 数量 |
+| :--- | ---: |
+| [音频与音乐](../categories/Audio_Music.md) | 19 |
+| [自动化与智能体](../categories/Automation_Agents.md) | 27 |
+| [商业与金融](../categories/Business_Finance.md) | 58 |
+| [编程与开发](../categories/Coding_Development.md) | 187 |
+| [客服与聊天](../categories/Customer_Service_Chat.md) | 21 |
+| [数据与分析](../categories/Data_Analytics.md) | 83 |
+| [设计与用户体验](../categories/Design_UX.md) | 72 |
+| [图像生成](../categories/Image_Generation.md) | 52 |
+| [效率与助手](../categories/Productivity_Assistant.md) | 375 |
+| [研究与教育](../categories/Research_Education.md) | 45 |
+| [销售与营销](../categories/Sales_Marketing.md) | 13 |
+| [视频与动画](../categories/Video_Animation.md) | 70 |
+| [写作与内容](../categories/Writing_Content.md) | 69 |
+| [其他](../categories/Miscellaneous.md) | 2,110 |
 
-由于数据集规模庞大（超过 5,300 个工具），翻译所有工具描述非常耗时。我们目前正在努力翻译完整的目录。
+想添加工具或修正链接？ [请在 GitHub 上提交 issue](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose) 或通过以下方式联系我： [Telegram](https://t.me/Saddex_x).
 
-在此期间，请参阅[英文 README](../README.md) 以获取完整、分类的工具列表。
-
----
-
-## 🤝 贡献与联系
-
-这是一项社区驱动的工作！我们非常乐意接受您在翻译工具名称和描述方面的帮助。
-
-如果您是母语人士并希望为翻译工作做出贡献，请通过 Telegram 联系维护者：[**Saddex__x**](https://t.me/Saddex_x)
+[英文目录](../README.md)
