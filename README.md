@@ -11,9 +11,9 @@ About 3,200 AI tools, sorted by what they do, so you can find one without scroll
 | Category | Tools |
 | :--- | ---: |
 | [Audio & Music](./categories/Audio_Music.md) | 19 |
-| [Automation & Agents](./categories/Automation_Agents.md) | 27 |
+| [Automation & Agents](./categories/Automation_Agents.md) | 28 |
 | [Business & Finance](./categories/Business_Finance.md) | 58 |
-| [Coding & Development](./categories/Coding_Development.md) | 187 |
+| [Coding & Development](./categories/Coding_Development.md) | 188 |
 | [Customer Service & Chat](./categories/Customer_Service_Chat.md) | 21 |
 | [Data & Analytics](./categories/Data_Analytics.md) | 83 |
 | [Design & UX](./categories/Design_UX.md) | 72 |

@@ -5,9 +5,9 @@ Plus de 3 200 outils d'IA, classés selon leur usage. Les noms et les descriptio
 | Catégorie | Outils |
 | :--- | ---: |
 | [Audio et musique](../categories/Audio_Music.md) | 19 |
-| [Automatisation et agents](../categories/Automation_Agents.md) | 27 |
+| [Automatisation et agents](../categories/Automation_Agents.md) | 28 |
 | [Business et finance](../categories/Business_Finance.md) | 58 |
-| [Code et développement](../categories/Coding_Development.md) | 187 |
+| [Code et développement](../categories/Coding_Development.md) | 188 |
 | [Service client et chat](../categories/Customer_Service_Chat.md) | 21 |
 | [Données et analyse](../categories/Data_Analytics.md) | 83 |
 | [Design et UX](../categories/Design_UX.md) | 72 |
