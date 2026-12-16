@@ -13,10 +13,10 @@ About 3,200 AI tools, sorted by what they do, so you can find one without scroll
 | [Audio & Music](./categories/Audio_Music.md) | 19 |
 | [Automation & Agents](./categories/Automation_Agents.md) | 28 |
 | [Business & Finance](./categories/Business_Finance.md) | 58 |
-| [Coding & Development](./categories/Coding_Development.md) | 188 |
+| [Coding & Development](./categories/Coding_Development.md) | 189 |
 | [Customer Service & Chat](./categories/Customer_Service_Chat.md) | 21 |
 | [Data & Analytics](./categories/Data_Analytics.md) | 83 |
-| [Design & UX](./categories/Design_UX.md) | 72 |
+| [Design & UX](./categories/Design_UX.md) | 73 |
 | [Image Generation](./categories/Image_Generation.md) | 52 |
 | [Productivity & Assistant](./categories/Productivity_Assistant.md) | 375 |
 | [Research & Education](./categories/Research_Education.md) | 45 |
@@ -25,7 +25,7 @@ About 3,200 AI tools, sorted by what they do, so you can find one without scroll
 | [Writing & Content](./categories/Writing_Content.md) | 69 |
 | [Miscellaneous](./categories/Miscellaneous.md) | 2,110 |
 
-The [website](https://aitools.sdxrnx.xyz) searches every name and description. It's built from these pages with `node site/build.mjs`, so editing a page here updates the site.
+The [website](https://aitools.sdxrnx.xyz) searches every name and description. It also covers about 22,000 more tools from [`data/more-tools.json`](./data/more-tools.json) that we only know by name and description, with a web search link instead of an address. It's built from these pages with `node site/build.mjs`, so editing a page here updates the site.
 
 ## What to expect
 
