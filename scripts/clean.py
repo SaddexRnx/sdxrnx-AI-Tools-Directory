@@ -83,6 +83,15 @@ def main():
             out.append(f"| **{r['name']}** | {r['desc']} | {price} | {link} |")
         open(f, "w", encoding="utf-8").write("\n".join(out) + "\n")
         print(f"{title}: {len(mine):,}")
+
+    # the category tables in the main page and the translated pages
+    counts = {os.path.basename(f)[:-3]: sum(r["category"] == os.path.basename(f)[:-3] for r in kept) for f in files}
+    for page in ["README.md"] + sorted(glob.glob("??/README.md")):
+        text = open(page, encoding="utf-8").read()
+        new = re.sub(r"(categories/(\w+)\.md\) \| )[\d,]+( \|)",
+                     lambda m: f"{m[1]}{counts[m[2]]:,}{m[3]}" if m[2] in counts else m[0], text)
+        if new != text:
+            open(page, "w", encoding="utf-8").write(new)
     print(f"\n{len(kept):,} tools. Removed {len(rows) - len(real):,} filler and {len(real) - len(kept):,} duplicates.")
 
 

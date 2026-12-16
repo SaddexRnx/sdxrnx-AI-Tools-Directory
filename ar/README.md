@@ -7,9 +7,9 @@
 | الفئة | عدد الأدوات |
 | :--- | ---: |
 | [الصوت والموسيقى](../categories/Audio_Music.md) | 19 |
-| [الأتمتة والوكلاء](../categories/Automation_Agents.md) | 27 |
+| [الأتمتة والوكلاء](../categories/Automation_Agents.md) | 28 |
 | [الأعمال والمالية](../categories/Business_Finance.md) | 58 |
-| [البرمجة والتطوير](../categories/Coding_Development.md) | 187 |
+| [البرمجة والتطوير](../categories/Coding_Development.md) | 188 |
 | [خدمة العملاء والمحادثة](../categories/Customer_Service_Chat.md) | 21 |
 | [البيانات والتحليلات](../categories/Data_Analytics.md) | 83 |
 | [التصميم وتجربة المستخدم](../categories/Design_UX.md) | 72 |
