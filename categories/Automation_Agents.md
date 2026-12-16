@@ -1,6 +1,6 @@
 # Automation & Agents
 
-27 tools. [Back to all categories](../README.md)
+28 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
@@ -20,6 +20,7 @@
 | **Klarops** | AI-powered productivity & risk insights for engineering teams — without micromanagement. | Paid | [Visit](https://klarops.com/) |
 | **Make (Integromat)** | Scenario builder with AI | Unknown | [Visit](https://www.make.com/) |
 | **Oracle Digital Assistant** | AI-powered conversational interface that enables enterprises to build chatbots and voice assistants. Includes natural language understanding, multi-channel deployment, and integration with Oracle applications. | Paid | [Visit](https://www.oracle.com/artificial-intelligence/) |
+| **Orkas** | Open-source desktop app for macOS and Windows where one lead agent shares work between specialist agents to produce reports, slides and other files. | Varies | [Visit](https://orkas.ai/) |
 | **qRaptor** | qRaptor is a revolutionary no-code platform for building agent-native AI applications. Create intelligent multi-agent systems with drag-and-drop simplicity. Perfect for enterprises and developers looking to build AI-powered applications quickly. | Unknown | [Visit](https://qraptor.com) |
 | **Relay.app** | Relay.app lets you build team-based automations with AI steps and human approvals. Ideal for processes that need more control than simple trigger-action tools can offer | Unknown | [Visit](https://link.aitoolsdirectory.com/relayapp) |
 | **Salesforce Einstein Copilot** | AI assistant that helps users work more efficiently by providing contextual suggestions and automating tasks within Salesforce applications. Includes natural language interactions and workflow automation. | Paid | [Visit](https://www.salesforce.com/news/stories/salesforce-unveils-einstein-copilot/) |

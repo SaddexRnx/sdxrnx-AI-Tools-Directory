@@ -1,9 +1,10 @@
 # Coding & Development
 
-187 tools. [Back to all categories](../README.md)
+188 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
+| **agent-qa** | Tests web and mobile apps from plain-English instructions and remembers what worked in earlier runs. | Unknown | [Visit](https://vostride.com/) |
 | **Ahrefs AI** |  | Free | [Visit](https://futuretools.link/ahrefs-ai) |
 | **AI Commits** | Git commit message generator using AI to create meaningful, standardized commit messages based on code changes and diffs. | Free | [Visit](https://ai-commits.com/) |
 | **Aider** | Open-source AI pair programmer that provides context-aware code editing, chat-based assistance, and terminal integration for enhanced coding. | Free | [Visit](https://aider.chat/) |
