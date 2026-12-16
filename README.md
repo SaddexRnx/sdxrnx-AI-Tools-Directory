@@ -2,6 +2,8 @@
 
 About 3,200 AI tools, sorted by what they do, so you can find one without scrolling through an alphabetical dump.
 
+**[Search it at aitools.sdxrnx.xyz](https://aitools.sdxrnx.xyz)**
+
 [العربية](./ar/README.md) · [中文](./zh/README.md) · [हिन्दी](./hi/README.md) · [Español](./es/README.md) · [Français](./fr/README.md)
 
 ## Categories
@@ -23,7 +25,7 @@ About 3,200 AI tools, sorted by what they do, so you can find one without scroll
 | [Writing & Content](./categories/Writing_Content.md) | 69 |
 | [Miscellaneous](./categories/Miscellaneous.md) | 2,110 |
 
-Looking for something specific? Press `t` on the repository page to search files, or use GitHub's search box with the tool's name.
+The [website](https://aitools.sdxrnx.xyz) searches every name and description. It's built from these pages with `node site/build.mjs`, so editing a page here updates the site.
 
 ## What to expect
 
@@ -44,6 +46,6 @@ Looking for something specific? Press `t` on the repository page to search files
 
 ## About
 
-I started this list for myself and kept adding to it. I'm Saddek, a developer in Algeria. More at [saddexrnx.github.io](https://saddexrnx.github.io), or write to me on [Telegram](https://t.me/Saddex_x).
+I started this list for myself and kept adding to it. I'm Saddek, a developer in Algeria. More at [sdxrnx.xyz](https://sdxrnx.xyz), or write to me on [Telegram](https://t.me/Saddex_x).
 
 Released under the [MIT license](./LICENSE).
