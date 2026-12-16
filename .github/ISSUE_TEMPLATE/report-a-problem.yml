@@ -8,5 +8,5 @@ body:
     validations: { required: true }
   - type: textarea
     id: wrong
-    attributes: { label: What's wrong, and what should it say? }
+    attributes: { label: "What's wrong, and what should it say?" }
     validations: { required: true }
