@@ -19,7 +19,11 @@ const cats = readdirSync("categories").filter((f) => f.endsWith(".md")).map((f) 
 });
 cats.sort((a, b) => (a.slug === "miscellaneous") - (b.slug === "miscellaneous") || a.title.localeCompare(b.title));
 const all = cats.flatMap((c) => c.tools.map((t) => [t.name, t.desc, t.price, t.url, c.slug])).sort((a, b) => a[0].localeCompare(b[0], "en", { sensitivity: "base" }));
-const total = all.length.toLocaleString("en");
+// Tools we know by name and description but have no address for: searchable, not on the category pages.
+const more = JSON.parse(readFileSync("data/more-tools.json", "utf8"));
+const num = (n) => n.toLocaleString("en");
+const total = num(all.length + more.length), linked = num(all.filter((t) => t[3]).length);
+const inCat = (c) => num(c.tools.length + more.filter((t) => t[3] === c.slug).length);
 
 const page = ({ title, desc, path, cover, body, script = "" }) => `<!doctype html>
 <html lang="en">
@@ -53,16 +57,17 @@ rmSync("dist", { recursive: true, force: true });
 mkdirSync("dist", { recursive: true });
 for (const f of ["style.css", "app.js", "fonts"]) cpSync(`site/${f}`, `dist/${f}`, { recursive: true });
 writeFileSync("dist/icon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#ffd21f"/><path d="M7 9h18M7 16h18M7 23h11" stroke="#17150c" stroke-width="4"/></svg>`);
-writeFileSync("dist/tools.json", JSON.stringify(all));
+writeFileSync("dist/tools.json", JSON.stringify([...all.filter((t) => t[3]), ...all.filter((t) => !t[3])]));
+writeFileSync("dist/more.json", JSON.stringify(more));
 writeFileSync("dist/index.html", page({
   title: "AI Tools Directory",
   desc: `Search ${total} AI tools by name or by what they do.`,
   path: "/",
   cover: `<h1>Find an AI tool by what it does</h1>
-<p>${total} tools in ${cats.length} categories. Type a job, like “subtitles” or “invoice”.</p>
-<form class="find" id="form" role="search"><input type="search" id="q" aria-label="Search tools" placeholder="What do you need to do?" autocomplete="off"><label><input type="checkbox" id="free"> Free only</label></form>`,
+<p>${total} tools in ${cats.length} categories, ${linked} of them with a direct link. Type a job, like “subtitles” or “invoice”.</p>
+<form class="find" id="form" role="search"><input type="search" id="q" aria-label="Search tools" placeholder="What do you need to do?" autocomplete="off"><label><input type="checkbox" id="free"> Free only</label><label><input type="checkbox" id="link"> With a link</label></form>`,
   body: `<main class="wrap">
-<div class="cats" role="group" aria-label="Category"><button data-c="" aria-pressed="true">All <span>${total}</span></button>${cats.map((c) => `<button data-c="${c.slug}" aria-pressed="false">${esc(c.title)} <span>${c.tools.length.toLocaleString("en")}</span></button>`).join("")}</div>
+<div class="cats" role="group" aria-label="Category"><button data-c="" aria-pressed="true">All <span>${total}</span></button>${cats.map((c) => `<button data-c="${c.slug}" aria-pressed="false">${esc(c.title)} <span>${inCat(c)}</span></button>`).join("")}</div>
 <div><p id="count" role="status">Loading ${total} tools</p><ul class="rows" id="rows"></ul>
 <p class="none" id="none" hidden>Nothing matches. Try a shorter word, or <a href="${REPO}/issues/new/choose">suggest a tool</a> that should be here.</p>
 <button class="more" id="more" hidden>Show more</button>
@@ -76,7 +81,7 @@ for (const c of cats) {
     title: `${c.title} AI tools`,
     desc: `${c.tools.length.toLocaleString("en")} AI tools for ${c.title.toLowerCase()}, with links and prices.`,
     path: `/${c.slug}/`,
-    cover: `<h1>${esc(c.title)}</h1><p>${c.tools.length.toLocaleString("en")} tools. <a href="/?c=${c.slug}">Search in this category</a></p>`,
+    cover: `<h1>${esc(c.title)}</h1><p>${num(c.tools.length)} picked tools. <a href="/?c=${c.slug}">Search all ${inCat(c)}</a></p>`,
     body: `<main class="wrap"><nav class="cats" aria-label="Categories">${cats.map((x) => `<a href="/${x.slug}/"${x === c ? ' aria-current="page"' : ""}>${esc(x.title)} <span>${x.tools.length.toLocaleString("en")}</span></a>`).join("")}</nav><ul class="rows">${c.tools.map(row).join("")}</ul></main>`,
   }));
 }
@@ -84,4 +89,4 @@ writeFileSync("dist/404.html", page({ title: "Page not found", desc: "This page 
 writeFileSync("dist/robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync("dist/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${["/", ...cats.map((c) => `/${c.slug}/`)].map((p) => `<url><loc>${SITE}${p}</loc></url>`).join("")}</urlset>\n`);
 writeFileSync("dist/_headers", `/*\n  Content-Security-Policy: default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`);
-console.log(`${total} tools, ${cats.length} categories`);
+console.log(`${total} tools (${linked} with a link), ${cats.length} categories`);
