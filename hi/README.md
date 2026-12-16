@@ -5,9 +5,9 @@
 | श्रेणी | टूल |
 | :--- | ---: |
 | [ऑडियो और संगीत](../categories/Audio_Music.md) | 19 |
-| [ऑटोमेशन और एजेंट](../categories/Automation_Agents.md) | 27 |
+| [ऑटोमेशन और एजेंट](../categories/Automation_Agents.md) | 28 |
 | [व्यापार और वित्त](../categories/Business_Finance.md) | 58 |
-| [कोडिंग और डेवलपमेंट](../categories/Coding_Development.md) | 187 |
+| [कोडिंग और डेवलपमेंट](../categories/Coding_Development.md) | 188 |
 | [ग्राहक सेवा और चैट](../categories/Customer_Service_Chat.md) | 21 |
 | [डेटा और एनालिटिक्स](../categories/Data_Analytics.md) | 83 |
 | [डिज़ाइन और UX](../categories/Design_UX.md) | 72 |
