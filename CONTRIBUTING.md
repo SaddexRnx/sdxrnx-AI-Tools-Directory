@@ -1,81 +1,32 @@
-# 🤝 Contributing to the Ultimate AI Tools Directory
+# Contributing
 
-Thank you for your interest in contributing to the **Ultimate AI Tools Directory**! Your help is essential to keeping this resource comprehensive, accurate, and up-to-date.
+## Suggest a tool
 
-This guide outlines the process for suggesting new tools, updating existing information, and contributing to the repository's structure and documentation.
+1. Search the repository for its name first.
+2. [Open an issue](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose) and pick "Suggest a tool".
 
----
+A tool should be live, use AI for its main job, and have its own website or repository.
 
-## 💡 How to Suggest a New AI Tool
+## Fix a tool
 
-We welcome submissions of new, innovative AI tools. Please follow these steps to ensure your submission is processed quickly:
+Pick "Report a problem" and say what's wrong: a dead link, an old price, the wrong category.
 
-### 1. Check for Duplicates
+## Edit it yourself
 
-Before submitting, please use the GitHub search bar to check if the tool is already listed in any of the [Category READMEs](./categories/).
+Every category is one Markdown table in [`categories/`](./categories/). Add a row like this:
 
-### 2. Open a New Issue
+```
+| **Tool name** | One plain sentence about what it does. | Free | [Visit](https://example.org) |
+```
 
-If the tool is not listed, open a new issue using the **"Suggest a New AI Tool"** template.
+- Price is `Free`, `Paid`, `Varies` or `Unknown`.
+- Link to the maker's own site, without tracking parameters.
+- Order doesn't matter. Run `python3 scripts/clean.py` and it sorts the pages, removes duplicates and updates the counts.
 
-**Required Information:**
+Then open a pull request against `main`.
 
-| Field | Description | Example |
-| :--- | :--- | :--- |
-| **Tool Name** | The official name of the AI tool. | `Midjourney` |
-| **Official Website URL** | The direct link to the tool's homepage. | `https://www.midjourney.com/` |
-| **Category** | Select the best-fitting category from the [Category Index](../README.md#%F0%9F%97%82%EF%B8%8F-category-index). | `Image Generation` |
-| **Description** | A concise, one-sentence summary of what the tool does. | `An independent research lab that produces a proprietary artificial intelligence program to create images from textual descriptions.` |
-| **Pricing Model** | State the pricing model clearly. | `Freemium (Free tier available, paid subscription for full features)` |
+## Translate
 
-### 3. Review Process
+The five language pages list the categories. Corrections from native speakers are very welcome.
 
-A maintainer will review your submission. If approved, the tool will be added to the appropriate category file and the issue will be closed.
-
----
-
-## 🛠️ How to Update or Correct Existing Information
-
-If you find a broken link, incorrect description, or outdated pricing, please help us fix it!
-
-### 1. Open a New Issue
-
-Open a new issue using the **"Report an Error or Update"** template.
-
-**Required Information:**
-
-| Field | Description |
-| :--- | :--- |
-| **Tool Name** | The name of the tool with the error. |
-| **Category** | The category where the tool is currently listed. |
-| **Nature of Error** | Briefly describe the issue (e.g., "Broken link," "Outdated description," "Incorrect pricing"). |
-| **Correction** | Provide the correct information (e.g., the new URL, the updated description, or the new pricing model). |
-
----
-
-## 🌐 Contributing to Translations
-
-The repository aims to be fully multilingual. If you are a native speaker of one of the placeholder languages (Arabic, Chinese, Hindi, Spanish, French, etc.), your contribution is invaluable!
-
-### 1. Translate the Tool Data
-
-We need help translating the `name` and `description` fields for all tools. This is a large task, so please contact the maintainer on Telegram to coordinate the effort: **@Saddex_x**
-
-### 2. Translate Documentation
-
-You can submit a Pull Request to translate the main `README.md` or this `CONTRIBUTING.md` file into your native language.
-
----
-
-## ⚙️ Repository Maintenance (For Advanced Contributors)
-
-If you wish to contribute directly to the code or repository structure, please follow the standard GitHub workflow:
-
-1.  **Fork** the repository.
-2.  **Clone** your fork locally.
-3.  Create a new **branch** for your changes (`git checkout -b feature/my-new-feature`).
-4.  Make your changes and **commit** them (`git commit -m "feat: add new feature"`).
-5.  **Push** your branch (`git push origin feature/my-new-feature`).
-6.  Open a **Pull Request** against the `main` branch of the original repository.
-
-All Pull Requests will be reviewed before merging. Thank you for making this the ultimate resource!
+Questions: [Telegram](https://t.me/Saddex_x).

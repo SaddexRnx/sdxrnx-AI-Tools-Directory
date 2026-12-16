@@ -1,0 +1,25 @@
+name: Suggest a tool
+description: Add an AI tool to the directory
+title: "Add: "
+body:
+  - type: input
+    id: name
+    attributes: { label: Tool name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Website, placeholder: "https://" }
+    validations: { required: true }
+  - type: input
+    id: what
+    attributes: { label: What does it do?, description: One plain sentence. }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Audio & Music, Automation & Agents, Business & Finance, Coding & Development, Customer Service & Chat, Data & Analytics, Design & UX, Image Generation, Productivity & Assistant, Research & Education, Sales & Marketing, Video & Animation, Writing & Content, Not sure]
+    validations: { required: true }
+  - type: dropdown
+    id: price
+    attributes: { label: Price, options: [Free, Paid, Varies, Not sure] }
