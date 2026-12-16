@@ -5,7 +5,7 @@
 | 类别 | 数量 |
 | :--- | ---: |
 | [音频与音乐](../categories/Audio_Music.md) | 19 |
-| [自动化与智能体](../categories/Automation_Agents.md) | 28 |
+| [自动化与智能体](../categories/Automation_Agents.md) | 29 |
 | [商业与金融](../categories/Business_Finance.md) | 58 |
 | [编程与开发](../categories/Coding_Development.md) | 189 |
 | [客服与聊天](../categories/Customer_Service_Chat.md) | 21 |

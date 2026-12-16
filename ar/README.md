@@ -7,7 +7,7 @@
 | الفئة | عدد الأدوات |
 | :--- | ---: |
 | [الصوت والموسيقى](../categories/Audio_Music.md) | 19 |
-| [الأتمتة والوكلاء](../categories/Automation_Agents.md) | 28 |
+| [الأتمتة والوكلاء](../categories/Automation_Agents.md) | 29 |
 | [الأعمال والمالية](../categories/Business_Finance.md) | 58 |
 | [البرمجة والتطوير](../categories/Coding_Development.md) | 189 |
 | [خدمة العملاء والمحادثة](../categories/Customer_Service_Chat.md) | 21 |

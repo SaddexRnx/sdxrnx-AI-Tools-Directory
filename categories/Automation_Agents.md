@@ -1,6 +1,6 @@
 # Automation & Agents
 
-28 tools. [Back to all categories](../README.md)
+29 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
@@ -17,6 +17,7 @@
 | **DoozerAI** | Transform Your Operational Efficiency with Agentic Digital Co-workers | Paid | [Visit](https://doozerai.com) |
 | **Gobii** | Agents that work | Unknown | [Visit](https://gobii.ai) |
 | **Google Cloud Contact Center AI** | AI-powered contact center solution that provides virtual agents, call summarization, and sentiment analysis. Integrates with existing contact center infrastructure to improve customer experience. | Unknown | [Visit](https://cloud.google.com/solutions/contact-center) |
+| **Health Vietnam MCP** | Open-source CC BY 4.0 clinical knowledge base, 5 installable AI agent SKILL.md packs, and zero-auth remote MCP server covering 960+ A–Z topics and 16 clinical calculators. | Free | [Visit](https://github.com/healthvietnam/healthvietnam.com) |
 | **Klarops** | AI-powered productivity & risk insights for engineering teams — without micromanagement. | Paid | [Visit](https://klarops.com/) |
 | **Make (Integromat)** | Scenario builder with AI | Unknown | [Visit](https://www.make.com/) |
 | **Oracle Digital Assistant** | AI-powered conversational interface that enables enterprises to build chatbots and voice assistants. Includes natural language understanding, multi-channel deployment, and integration with Oracle applications. | Paid | [Visit](https://www.oracle.com/artificial-intelligence/) |
