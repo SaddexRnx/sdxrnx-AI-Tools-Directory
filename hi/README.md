@@ -15,7 +15,7 @@
 | [उत्पादकता और सहायक](../categories/Productivity_Assistant.md) | 375 |
 | [शोध और शिक्षा](../categories/Research_Education.md) | 45 |
 | [बिक्री और मार्केटिंग](../categories/Sales_Marketing.md) | 13 |
-| [वीडियो और एनिमेशन](../categories/Video_Animation.md) | 70 |
+| [वीडियो और एनिमेशन](../categories/Video_Animation.md) | 71 |
 | [लेखन और कंटेंट](../categories/Writing_Content.md) | 69 |
 | [अन्य](../categories/Miscellaneous.md) | 2,110 |
 

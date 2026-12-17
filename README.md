@@ -21,7 +21,7 @@ About 3,200 AI tools, sorted by what they do, so you can find one without scroll
 | [Productivity & Assistant](./categories/Productivity_Assistant.md) | 375 |
 | [Research & Education](./categories/Research_Education.md) | 45 |
 | [Sales & Marketing](./categories/Sales_Marketing.md) | 13 |
-| [Video & Animation](./categories/Video_Animation.md) | 70 |
+| [Video & Animation](./categories/Video_Animation.md) | 71 |
 | [Writing & Content](./categories/Writing_Content.md) | 69 |
 | [Miscellaneous](./categories/Miscellaneous.md) | 2,110 |
 
