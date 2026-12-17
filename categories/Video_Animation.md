@@ -1,6 +1,6 @@
 # Video & Animation
 
-70 tools. [Back to all categories](../README.md)
+71 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
@@ -61,6 +61,7 @@
 | **Sora** | OpenAI's revolutionary text-to-video generation model capable of creating up to a minute-long videos while maintaining visual quality and prompt adherence. Features storyboard functionality, image animation, and community-driven remix capabilities. | Unknown | [Visit](https://sora.com/) |
 | **Specialized Enhancement Tools** | Targeted AI tools for specific video enhancement tasks including face restoration, artifact removal, motion compensation, and content-aware upscaling. | Unknown | [Visit](https://www.specializedai.com/video-enhancement) |
 | **Speechify Dubbing** | Advanced AI dubbing platform with customizable voices, emotion synchronization, and support for 40+ languages. Integrated with video translation workflows. | Free | [Visit](https://speechify.com/dubbing/) |
+| **SpokesX** | AI spokesperson and short-form marketing video workspace with reusable virtual actors, brand context, and pre-publish review. | Paid | [Visit](https://www.spokesx.com) |
 | **Topaz Video AI** | Professional AI-powered video enhancement software featuring 30+ AI models for denoising, upscaling to 4K, motion deblur, and cinematic-grade quality enhancement. | Unknown | [Visit](https://www.topazlabs.com/topaz-video) |
 | **Topaz Video Enhance** | Free online AI video enhancement tool offering instant 4K quality improvement, sharpening, and one-click video enhancement with no software installation required. | Free | [Visit](https://www.topazlabs.com/tools/video-enhancer) |
 | **Various AI Enhancement Platforms** | Multiple emerging AI video enhancement platforms offering cloud-based processing, batch processing, and specialized enhancement for specific video types and quality issues. | Free | [Visit](https://www.ai-video-enhancer.com/) |

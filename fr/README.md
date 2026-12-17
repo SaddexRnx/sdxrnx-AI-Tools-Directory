@@ -15,7 +15,7 @@ Plus de 3 200 outils d'IA, classés selon leur usage. Les noms et les descriptio
 | [Productivité et assistants](../categories/Productivity_Assistant.md) | 375 |
 | [Recherche et éducation](../categories/Research_Education.md) | 45 |
 | [Ventes et marketing](../categories/Sales_Marketing.md) | 13 |
-| [Vidéo et animation](../categories/Video_Animation.md) | 70 |
+| [Vidéo et animation](../categories/Video_Animation.md) | 71 |
 | [Rédaction et contenu](../categories/Writing_Content.md) | 69 |
 | [Divers](../categories/Miscellaneous.md) | 2,110 |
 
