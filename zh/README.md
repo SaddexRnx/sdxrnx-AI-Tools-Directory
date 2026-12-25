@@ -15,7 +15,7 @@
 | [效率与助手](../categories/Productivity_Assistant.md) | 375 |
 | [研究与教育](../categories/Research_Education.md) | 45 |
 | [销售与营销](../categories/Sales_Marketing.md) | 13 |
-| [视频与动画](../categories/Video_Animation.md) | 70 |
+| [视频与动画](../categories/Video_Animation.md) | 71 |
 | [写作与内容](../categories/Writing_Content.md) | 69 |
 | [其他](../categories/Miscellaneous.md) | 2,110 |
 
