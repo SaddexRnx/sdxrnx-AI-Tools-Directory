@@ -17,7 +17,7 @@
 | [الإنتاجية والمساعدون](../categories/Productivity_Assistant.md) | 375 |
 | [البحث والتعليم](../categories/Research_Education.md) | 45 |
 | [المبيعات والتسويق](../categories/Sales_Marketing.md) | 13 |
-| [الفيديو والتحريك](../categories/Video_Animation.md) | 70 |
+| [الفيديو والتحريك](../categories/Video_Animation.md) | 71 |
 | [الكتابة والمحتوى](../categories/Writing_Content.md) | 69 |
 | [متفرقات](../categories/Miscellaneous.md) | 2,110 |
 
