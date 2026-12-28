@@ -1,10 +1,23 @@
+<p align="center"><b>English</b> · <a href="./ar/README.md">العربية</a> · <a href="./fr/README.md">Français</a> · <a href="./es/README.md">Español</a> · <a href="./zh/README.md">中文</a> · <a href="./hi/README.md">हिन्दी</a></p>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/logo-dark.svg">
+  <img src="./docs/logo.svg" width="112" height="112" alt="AI Tools Directory logo">
+</picture>
+
 # AI Tools Directory
 
-About 3,200 AI tools, sorted by what they do, so you can find one without scrolling through an alphabetical dump.
+<p><b>More than 25,000 AI tools, sorted by what they do.</b></p>
 
-**[Search it at aitools.sdxrnx.xyz](https://aitools.sdxrnx.xyz)**
+<p><a href="https://aitools.sdxrnx.xyz"><b>Search the directory</b></a> &nbsp;|&nbsp; <a href="https://t.me/Saddex_x">Telegram</a> &nbsp;|&nbsp; <a href="https://sdxrnx.xyz">My other projects</a></p>
 
-[العربية](./ar/README.md) · [中文](./zh/README.md) · [हिन्दी](./hi/README.md) · [Español](./es/README.md) · [Français](./fr/README.md)
+</div>
+
+<p align="center">
+  <img src="./docs/site.webp" width="100%" alt="aitools.sdxrnx.xyz">
+</p>
 
 ## Categories
 
@@ -44,8 +57,12 @@ The [website](https://aitools.sdxrnx.xyz) searches every name and description. I
 
 [`all_tools_translated_sample.json`](./all_tools_translated_sample.json) is a small sample of entries with translations, for anyone who wants to build on it.
 
-## About
+## License
 
-I started this list for myself and kept adding to it. I'm Saddek, a developer in Algeria. More at [sdxrnx.xyz](https://sdxrnx.xyz), or write to me on [Telegram](https://t.me/Saddex_x).
+[MIT](./LICENSE).
 
-Released under the [MIT license](./LICENSE).
+## Contact
+
+Found a bug, or want to talk about it? Write to me on **[Telegram: @Saddex_x](https://t.me/Saddex_x)**.
+
+Built by [Saddek Renane](https://github.com/SaddexRnx), a developer from Algeria living in Doha.

@@ -42,7 +42,7 @@ const page = ({ title, desc, path, cover, body, script = "" }) => `<!doctype htm
 </head>
 <body>
 <header class="cover"><div class="wrap">
-<nav><a href="/">AI Tools Directory</a><a href="${REPO}/issues/new/choose">Add a tool</a></nav>
+<nav><a class="home" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="12" y="78" width="76" height="11" rx="0" fill="currentColor" /><rect x="16" y="18" width="15" height="54" rx="0" fill="currentColor" /><rect x="35" y="30" width="15" height="42" rx="0" fill="currentColor" /><rect x="60" y="20" width="15" height="53" rx="0" fill="#fff" transform="rotate(-14 67 46)"/></svg>AI Tools Directory</a><a href="${REPO}/issues/new/choose">Add a tool</a></nav>
 ${cover}
 </div></header>
 ${body}
@@ -56,7 +56,7 @@ const row = (t) => `<li><b>${t.url ? `<a href="${esc(t.url)}" target="_blank" re
 rmSync("dist", { recursive: true, force: true });
 mkdirSync("dist", { recursive: true });
 for (const f of ["style.css", "app.js", "fonts"]) cpSync(`site/${f}`, `dist/${f}`, { recursive: true });
-writeFileSync("dist/icon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#ffd21f"/><path d="M7 9h18M7 16h18M7 23h11" stroke="#17150c" stroke-width="4"/></svg>`);
+writeFileSync("dist/icon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="0" fill="#ffd21f"/><g transform="translate(13 13) scale(0.74)"><rect x="12" y="78" width="76" height="11" rx="0" fill="#17150c" /><rect x="16" y="18" width="15" height="54" rx="0" fill="#17150c" /><rect x="35" y="30" width="15" height="42" rx="0" fill="#17150c" /><rect x="60" y="20" width="15" height="53" rx="0" fill="#ffffff" transform="rotate(-14 67 46)"/></g></svg>`);
 writeFileSync("dist/tools.json", JSON.stringify([...all.filter((t) => t[3]), ...all.filter((t) => !t[3])]));
 writeFileSync("dist/more.json", JSON.stringify(more));
 writeFileSync("dist/index.html", page({

@@ -9,6 +9,7 @@ a{color:var(--link)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .cover{background:var(--yellow);color:var(--on-yellow);padding:28px 0 34px}
 .cover a{color:inherit}
+.home{display:inline-flex;align-items:center;gap:9px}.home svg{width:30px;height:30px}
 .cover nav{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;font-weight:600;font-size:16px}
 h1{font:600 clamp(44px,9vw,104px)/.92 BarlowSC,sans-serif;letter-spacing:-.02em;margin:34px 0 14px;text-wrap:balance}
 .cover p{margin:0 0 24px;font-size:19px;max-width:56ch}

@@ -1,6 +1,25 @@
-# Répertoire d'outils d'IA
+<p align="center"><a href="../README.md">English</a> · <a href="../ar/README.md">العربية</a> · <b>Français</b> · <a href="../es/README.md">Español</a> · <a href="../zh/README.md">中文</a> · <a href="../hi/README.md">हिन्दी</a></p>
 
-Plus de 3 200 outils d'IA, classés selon leur usage. Les noms et les descriptions sont en anglais.
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../docs/logo-dark.svg">
+  <img src="../docs/logo.svg" width="112" height="112" alt="AI Tools Directory logo">
+</picture>
+
+# Annuaire d’outils d’IA
+
+<p><b>Plus de 25 000 outils d’IA, classés selon ce qu’ils font.</b></p>
+
+<p><a href="https://aitools.sdxrnx.xyz"><b>Chercher dans l’annuaire</b></a> &nbsp;|&nbsp; <a href="https://t.me/Saddex_x">Telegram</a> &nbsp;|&nbsp; <a href="https://sdxrnx.xyz">Mes autres projets</a></p>
+
+</div>
+
+<p align="center">
+  <img src="../docs/site.webp" width="100%" alt="aitools.sdxrnx.xyz">
+</p>
+
+Les noms et descriptions sont en anglais. Le tableau contient les outils choisis à la main. Le site cherche aussi dans environ 22 000 autres.
 
 | Catégorie | Outils |
 | :--- | ---: |
@@ -19,6 +38,12 @@ Plus de 3 200 outils d'IA, classés selon leur usage. Les noms et les descriptio
 | [Rédaction et contenu](../categories/Writing_Content.md) | 69 |
 | [Divers](../categories/Miscellaneous.md) | 2,110 |
 
-Un outil à ajouter ou un lien à corriger ? [Ouvrez un ticket sur GitHub](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose) ou écrivez-moi sur [Telegram](https://t.me/Saddex_x).
+## Ajouter ou corriger un outil
 
-[Index en anglais](../README.md)
+[Ouvrez une demande sur GitHub](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose). Être dans la liste n’est pas une recommandation, et les prix changent : vérifiez avant de payer.
+
+## Contact
+
+Un problème, une idée ? Écrivez-moi sur **[Telegram : @Saddex_x](https://t.me/Saddex_x)**.
+
+Fait par [Saddek Renane](https://github.com/SaddexRnx), développeur algérien installé à Doha.

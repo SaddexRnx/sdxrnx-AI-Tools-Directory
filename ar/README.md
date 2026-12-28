@@ -1,8 +1,27 @@
-<div dir="rtl">
+<p align="center"><a href="../README.md">English</a> · <b>العربية</b> · <a href="../fr/README.md">Français</a> · <a href="../es/README.md">Español</a> · <a href="../zh/README.md">中文</a> · <a href="../hi/README.md">हिन्दी</a></p>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../docs/logo-dark.svg">
+  <img src="../docs/logo.svg" width="112" height="112" alt="AI Tools Directory logo">
+</picture>
 
 # دليل أدوات الذكاء الاصطناعي
 
-أكثر من 3,200 أداة ذكاء اصطناعي، مرتبة حسب ما تفعله. أسماء الأدوات وأوصافها بالإنجليزية.
+<p dir="rtl"><b>أكثر من 25,000 أداة ذكاء اصطناعي، مرتبة حسب ما تفعله.</b></p>
+
+<p><a href="https://aitools.sdxrnx.xyz"><b>ابحث في الدليل</b></a> &nbsp;|&nbsp; <a href="https://t.me/Saddex_x">Telegram</a> &nbsp;|&nbsp; <a href="https://sdxrnx.xyz">مشاريعي الأخرى</a></p>
+
+</div>
+
+<p align="center">
+  <img src="../docs/site.webp" width="100%" alt="aitools.sdxrnx.xyz">
+</p>
+
+<div dir="rtl">
+
+أسماء الأدوات وأوصافها بالإنجليزية. الجدول يضم الأدوات المختارة، والموقع يبحث فيها وفي نحو 22,000 أداة أخرى.
 
 | الفئة | عدد الأدوات |
 | :--- | ---: |
@@ -21,8 +40,14 @@
 | [الكتابة والمحتوى](../categories/Writing_Content.md) | 69 |
 | [متفرقات](../categories/Miscellaneous.md) | 2,110 |
 
-لإضافة أداة أو تصحيح رابط [افتح طلبًا على GitHub](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose) أو راسلني على [تيليجرام](https://t.me/Saddex_x).
+## أضف أداة أو صحّح رابطًا
 
-[الفهرس الإنجليزي](../README.md)
+[افتح طلبًا على GitHub](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory/issues/new/choose). وجود أداة هنا ليس توصية بها، والأسعار تتغيّر، فتحقق قبل أن تدفع.
+
+## تواصل معي
+
+وجدت مشكلة أو عندك فكرة؟ راسلني على **[تيليغرام: ‎@Saddex_x](https://t.me/Saddex_x)**.
+
+من تطوير [Saddek Renane](https://github.com/SaddexRnx)، مطوّر جزائري يعيش في الدوحة.
 
 </div>
