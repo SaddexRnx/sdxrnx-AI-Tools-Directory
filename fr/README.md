@@ -33,8 +33,8 @@ Les noms et descriptions sont en anglais. Le tableau contient les outils choisis
 | [Génération d'images](../categories/Image_Generation.md) | 52 |
 | [Productivité et assistants](../categories/Productivity_Assistant.md) | 375 |
 | [Recherche et éducation](../categories/Research_Education.md) | 45 |
-| [Ventes et marketing](../categories/Sales_Marketing.md) | 13 |
-| [Vidéo et animation](../categories/Video_Animation.md) | 71 |
+| [Ventes et marketing](../categories/Sales_Marketing.md) | 14 |
+| [Vidéo et animation](../categories/Video_Animation.md) | 72 |
 | [Rédaction et contenu](../categories/Writing_Content.md) | 69 |
 | [Divers](../categories/Miscellaneous.md) | 2,110 |
 

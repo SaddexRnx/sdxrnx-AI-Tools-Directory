@@ -33,8 +33,8 @@
 | [Image Generation](./categories/Image_Generation.md) | 52 |
 | [Productivity & Assistant](./categories/Productivity_Assistant.md) | 375 |
 | [Research & Education](./categories/Research_Education.md) | 45 |
-| [Sales & Marketing](./categories/Sales_Marketing.md) | 13 |
-| [Video & Animation](./categories/Video_Animation.md) | 71 |
+| [Sales & Marketing](./categories/Sales_Marketing.md) | 14 |
+| [Video & Animation](./categories/Video_Animation.md) | 72 |
 | [Writing & Content](./categories/Writing_Content.md) | 69 |
 | [Miscellaneous](./categories/Miscellaneous.md) | 2,110 |
 

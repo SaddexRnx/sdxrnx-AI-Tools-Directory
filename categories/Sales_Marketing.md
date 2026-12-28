@@ -1,6 +1,6 @@
 # Sales & Marketing
 
-13 tools. [Back to all categories](../README.md)
+14 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
@@ -16,4 +16,5 @@
 | **OCEAN.IO** | AI-driven B2B prospecting with lookalike search and lead generation. | Unknown | [Visit](https://ocean.io/) |
 | **Quickads** | AI ad generator with a 20M+ ad library, fast image and video creation, and direct publishing tools for small businesses, agencies, and marketing teams | Unknown | [Visit](https://link.aitoolsdirectory.com/quickads) |
 | **SEMrush AI** |  | Unknown | [Visit](https://futuretools.link/semrush-ai) |
+| **Sofia** | Writes social media posts for a small business in its own voice, then schedules and publishes them once approved. | Varies | [Visit](https://www.sofia-post.com/en) |
 | **Zaplify** | Tired of tedious sales tasks? Let Zaplify do the job for you. Find your ideal customers, reach out automatically, and get actionable insights – all in one platform. Driven by AI. | Unknown | [Visit](https://zaplify.com) |

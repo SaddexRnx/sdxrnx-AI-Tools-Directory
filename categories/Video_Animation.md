@@ -1,6 +1,6 @@
 # Video & Animation
 
-71 tools. [Back to all categories](../README.md)
+72 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
@@ -34,6 +34,7 @@
 | **Klap** | AI transforms long videos into viral short clips effortlessly. | Unknown | [Visit](https://klap.app/) |
 | **Kling AI** | High-quality AI video generator known for competitive results compared to Sora and Veo 3. Offers advanced video generation capabilities with professional-grade output quality. | Free | [Visit](https://kling.kuaishou.com/) |
 | **Legacy Video Restoration Tools** | AI-powered restoration tools specifically designed for vintage, archival, and damaged video content with specialized algorithms for historical footage recovery. | Unknown | [Visit](https://www.legacyrestore.ai/) |
+| **LobbyClip** | Turns two photos into a short video of a duo in a Hotel Lobby-style scene. | Paid | [Visit](https://www.lobbyclip.com/) |
 | **LTX Studio** | Professional AI video creation platform by Lightricks offering extreme creative control with character management, scene breakdown, and comprehensive video editing features. Targets short film production. | Free | [Visit](https://ltx.studio/) |
 | **Luma AI** | 3D capture and generation | Unknown | [Visit](https://lumalabs.ai/) |
 | **Luma AI Dream Machine** | AI video and image generation platform with advanced video models. Features text-to-video, image-to-video conversion, 4K output, and various quality options (SDR, HDR, EXR) for creative content. | Free | [Visit](https://lumalabs.ai/dream-machine) |

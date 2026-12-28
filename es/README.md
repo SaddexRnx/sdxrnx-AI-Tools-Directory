@@ -14,8 +14,8 @@ Más de 3200 herramientas de IA, ordenadas por lo que hacen. Los nombres y las d
 | [Generación de imágenes](../categories/Image_Generation.md) | 52 |
 | [Productividad y asistentes](../categories/Productivity_Assistant.md) | 375 |
 | [Investigación y educación](../categories/Research_Education.md) | 45 |
-| [Ventas y marketing](../categories/Sales_Marketing.md) | 13 |
-| [Vídeo y animación](../categories/Video_Animation.md) | 71 |
+| [Ventas y marketing](../categories/Sales_Marketing.md) | 14 |
+| [Vídeo y animación](../categories/Video_Animation.md) | 72 |
 | [Escritura y contenido](../categories/Writing_Content.md) | 69 |
 | [Varios](../categories/Miscellaneous.md) | 2,110 |
 

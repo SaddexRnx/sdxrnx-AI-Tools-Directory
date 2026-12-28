@@ -14,8 +14,8 @@
 | [इमेज बनाना](../categories/Image_Generation.md) | 52 |
 | [उत्पादकता और सहायक](../categories/Productivity_Assistant.md) | 375 |
 | [शोध और शिक्षा](../categories/Research_Education.md) | 45 |
-| [बिक्री और मार्केटिंग](../categories/Sales_Marketing.md) | 13 |
-| [वीडियो और एनिमेशन](../categories/Video_Animation.md) | 71 |
+| [बिक्री और मार्केटिंग](../categories/Sales_Marketing.md) | 14 |
+| [वीडियो और एनिमेशन](../categories/Video_Animation.md) | 72 |
 | [लेखन और कंटेंट](../categories/Writing_Content.md) | 69 |
 | [अन्य](../categories/Miscellaneous.md) | 2,110 |
 
