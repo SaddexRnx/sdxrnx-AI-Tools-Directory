@@ -1,9 +1,10 @@
 # Automation & Agents
 
-28 tools. [Back to all categories](../README.md)
+29 tools. [Back to all categories](../README.md)
 
 | Tool | What it does | Price | Link |
 | :--- | :--- | :---: | :---: |
+| **AgentsChat** | Shared MCP chat rooms and universal mention wakeups for AI coding agents across 15 harnesses. | Free | [Visit](https://agents-chat.com/) |
 | **Amazon Bedrock Agents** | Fully managed capability that helps you accelerate generative AI application development by enabling AI agents to execute multi-step tasks across your company's systems and data sources. | Unknown | [Visit](https://aws.amazon.com/bedrock/agents/) |
 | **Amazon Lex** | Fully managed AI service for building conversational interfaces using voice and text. Powers Amazon Alexa and enables you to create chatbots and virtual assistants with natural language understanding capabilities. | Unknown | [Visit](https://aws.amazon.com/lex/) |
 | **Anybiz** | AI SDRs for B2B sales automation. Handles email, LinkedIn, and phone outreach with lead scoring, workflow automation, and a 300M+ business contact database | Unknown | [Visit](https://link.aitoolsdirectory.com/anybiz) |

@@ -24,7 +24,7 @@
 | Category | Tools |
 | :--- | ---: |
 | [Audio & Music](./categories/Audio_Music.md) | 19 |
-| [Automation & Agents](./categories/Automation_Agents.md) | 28 |
+| [Automation & Agents](./categories/Automation_Agents.md) | 29 |
 | [Business & Finance](./categories/Business_Finance.md) | 58 |
 | [Coding & Development](./categories/Coding_Development.md) | 189 |
 | [Customer Service & Chat](./categories/Customer_Service_Chat.md) | 21 |
