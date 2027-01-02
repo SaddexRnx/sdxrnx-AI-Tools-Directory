@@ -24,7 +24,7 @@ Les noms et descriptions sont en anglais. Le tableau contient les outils choisis
 | Catégorie | Outils |
 | :--- | ---: |
 | [Audio et musique](../categories/Audio_Music.md) | 19 |
-| [Automatisation et agents](../categories/Automation_Agents.md) | 28 |
+| [Automatisation et agents](../categories/Automation_Agents.md) | 29 |
 | [Business et finance](../categories/Business_Finance.md) | 58 |
 | [Code et développement](../categories/Coding_Development.md) | 189 |
 | [Service client et chat](../categories/Customer_Service_Chat.md) | 21 |

@@ -5,7 +5,7 @@ Más de 3200 herramientas de IA, ordenadas por lo que hacen. Los nombres y las d
 | Categoría | Herramientas |
 | :--- | ---: |
 | [Audio y música](../categories/Audio_Music.md) | 19 |
-| [Automatización y agentes](../categories/Automation_Agents.md) | 28 |
+| [Automatización y agentes](../categories/Automation_Agents.md) | 29 |
 | [Negocios y finanzas](../categories/Business_Finance.md) | 58 |
 | [Programación y desarrollo](../categories/Coding_Development.md) | 189 |
 | [Atención al cliente y chat](../categories/Customer_Service_Chat.md) | 21 |
